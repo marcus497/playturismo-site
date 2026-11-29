@@ -217,9 +217,9 @@ footer a{color:#fff}
 <section id="cotacao" class="cotacao"><div class="faixa">
   <div class="sobre-titulo"><span class="olho">Fale com a gente</span><h2>Peça sua <em>cotação</em></h2><p>Escolha com quem falar ou monte o pedido logo abaixo. Nos dois casos, a conversa abre no seu WhatsApp.</p></div>
   <div class="gente" id="gente">
-    <a class="pessoa" data-zap="5561993148486" data-nome="Célia" target="_blank" rel="noopener"><span class="inicial">C</span><span class="quem"><strong>Célia</strong><small>Viagens a lazer</small></span><span class="chamar">Chamar no WhatsApp</span></a>
-    <a class="pessoa" data-zap="5561981687173" data-nome="Neide" target="_blank" rel="noopener"><span class="inicial">N</span><span class="quem"><strong>Neide</strong><small>Grupos e cruzeiros</small></span><span class="chamar">Chamar no WhatsApp</span></a>
-    <a class="pessoa" data-zap="5561983777737" data-nome="Marcus" target="_blank" rel="noopener"><span class="inicial">M</span><span class="quem"><strong>Marcus</strong><small>Viagens de empresas</small></span><span class="chamar">Chamar no WhatsApp</span></a>
+    <a class="pessoa" data-zap="5561993148486" data-nome="Célia" target="_blank" rel="noopener"><span class="inicial">C</span><span class="quem"><strong>Célia</strong><small>Lazer e viagens de empresas</small></span><span class="chamar">Chamar no WhatsApp</span></a>
+    <a class="pessoa" data-zap="5561981687173" data-nome="Neide" target="_blank" rel="noopener"><span class="inicial">N</span><span class="quem"><strong>Neide</strong><small>Lazer e viagens de empresas</small></span><span class="chamar">Chamar no WhatsApp</span></a>
+    <a class="pessoa" data-zap="5561983777737" data-nome="Marcus" target="_blank" rel="noopener"><span class="inicial">M</span><span class="quem"><strong>Marcus</strong><small>Contratos para empresas, novos clientes</small></span><span class="chamar">Chamar no WhatsApp</span></a>
   </div>
   <p class="obrigado">Obrigado pela visita. Atendemos de segunda a sexta, das 9h às 18h30, e aos sábados, das 9h às 13h. Fora desse horário, deixe a mensagem que a gente responde assim que abrir.</p>
   <h3 class="ou-monte">Ou monte seu pedido de cotação</h3>
@@ -275,7 +275,7 @@ fetch("videos.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(lista=>{
 }).catch(()=>{});
 </script>
 <script>
-const ZAP={ "Lazer":["5561993148486","Célia, lazer, (61) 99314-8486"], "Empresa":["5561983777737","Marcus, empresas, (61) 98377-7737"], "Grupo ou cruzeiro":["5561981687173","Neide, grupos, (61) 98168-7173"] };
+const ZAP={ "Lazer":["5561993148486","Célia, lazer e empresas, (61) 99314-8486"], "Empresa":["5561983777737","Marcus, contratos para empresas, (61) 98377-7737"], "Grupo ou cruzeiro":["5561981687173","Neide, lazer e empresas, (61) 98168-7173"] };
 const v=id=>document.getElementById(id).value.trim();
 const data=s=>s?s.split("-").reverse().join("/"):"a combinar";
 document.querySelectorAll("[data-destino]").forEach(a=>a.addEventListener("click",()=>{document.getElementById("c-destino").value=a.dataset.destino;}));
