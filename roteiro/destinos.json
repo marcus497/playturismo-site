@@ -1,0 +1,544 @@
+{
+ "atualizado": "2026-11-29",
+ "destinos": [
+  {
+   "id": "rio-de-janeiro",
+   "nome": "Rio de Janeiro",
+   "sub": "Brasil · praia, vista e samba",
+   "sigla": "RJ",
+   "cor": "#128C4B",
+   "lugares": [
+    {
+     "nome": "Cristo Redentor",
+     "tipo": "Vista",
+     "horas": 3.0,
+     "lat": -22.9519,
+     "lon": -43.2105,
+     "descricao": "O cartão-postal do Brasil, no alto do Corcovado. Vá cedo para fugir da fila e das nuvens.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-cristo",
+     "credito": "Arne Müseler · CC BY-SA 3.0 de"
+    },
+    {
+     "nome": "Pão de Açúcar",
+     "tipo": "Vista",
+     "horas": 3.0,
+     "lat": -22.9492,
+     "lon": -43.1545,
+     "descricao": "O bondinho sobe em duas etapas. O fim de tarde lá de cima é dos mais bonitos da cidade.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-pao",
+     "credito": "Ccarelo · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Praia de Copacabana",
+     "tipo": "Praia",
+     "horas": 3.0,
+     "lat": -22.9711,
+     "lon": -43.1822,
+     "descricao": "Calçadão, quiosques e o mar. Boa para caminhar de manhã cedo.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-copa",
+     "credito": "Gustavo Facci · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Praia de Ipanema",
+     "tipo": "Praia",
+     "horas": 3.0,
+     "lat": -22.9868,
+     "lon": -43.205,
+     "descricao": "A praia mais charmosa do Rio. O pôr do sol no Arpoador costuma ganhar aplausos.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-ipanema",
+     "credito": "Zigomitros Athanasios · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Jardim Botânico",
+     "tipo": "Natureza",
+     "horas": 2.5,
+     "lat": -22.9676,
+     "lon": -43.2249,
+     "descricao": "Palmeiras imperiais, orquidário e sombra. Um respiro no meio da cidade.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-jardim",
+     "credito": "Marinelson Almeida · CC BY 2.0"
+    },
+    {
+     "nome": "Parque Lage",
+     "tipo": "Natureza",
+     "horas": 1.5,
+     "lat": -22.9606,
+     "lon": -43.212,
+     "descricao": "Palacete aos pés do Corcovado, com café no pátio interno.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-lage",
+     "credito": "Wilfredor · CC0"
+    },
+    {
+     "nome": "Lagoa Rodrigo de Freitas",
+     "tipo": "Natureza",
+     "horas": 1.5,
+     "lat": -22.974,
+     "lon": -43.211,
+     "descricao": "Volta de bicicleta ou pedalinho, com vista para o Cristo.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-lagoa",
+     "credito": "Ana Carolina do Nascimento Guimarães · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Escadaria Selarón",
+     "tipo": "Cultura",
+     "horas": 1.0,
+     "lat": -22.9153,
+     "lon": -43.179,
+     "descricao": "Os degraus de azulejos coloridos entre a Lapa e Santa Teresa.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-selaron",
+     "credito": "Donatas Dabravolskas · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Santa Teresa",
+     "tipo": "Cultura",
+     "horas": 2.5,
+     "lat": -22.921,
+     "lon": -43.188,
+     "descricao": "Bairro de ladeiras, ateliês e o bondinho amarelo.",
+     "fecha": [],
+     "gps": "Largo dos Guimarães, Santa Teresa, Rio de Janeiro",
+     "foto": "rio-santa",
+     "credito": "Fulviusbsas · CC BY 4.0"
+    },
+    {
+     "nome": "Museu do Amanhã",
+     "tipo": "Cultura",
+     "horas": 2.5,
+     "lat": -22.8945,
+     "lon": -43.1797,
+     "descricao": "Museu de ciências na Praça Mauá, em prédio que já vale a visita.",
+     "fecha": [
+      3
+     ],
+     "gps": "",
+     "foto": "rio-amanha",
+     "credito": "Arne Müseler · CC BY-SA 3.0 de"
+    },
+    {
+     "nome": "AquaRio",
+     "tipo": "Família",
+     "horas": 2.5,
+     "lat": -22.893,
+     "lon": -43.192,
+     "descricao": "Um dos maiores aquários da América do Sul, com túnel entre os tubarões.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-aquario",
+     "credito": "Jorge Brazil · CC BY 2.0"
+    },
+    {
+     "nome": "Maracanã",
+     "tipo": "Esporte",
+     "horas": 2.0,
+     "lat": -22.9121,
+     "lon": -43.2302,
+     "descricao": "Visita guiada ao estádio: vestiário, túnel e beira do gramado.",
+     "fecha": [],
+     "gps": "Estádio do Maracanã, Rio de Janeiro",
+     "foto": "rio-maraca",
+     "credito": "Arthur Boppré · CC BY 2.0"
+    },
+    {
+     "nome": "Confeitaria Colombo",
+     "tipo": "Sabor",
+     "horas": 1.5,
+     "lat": -22.9048,
+     "lon": -43.1767,
+     "descricao": "Salão centenário no Centro, para um café com doce.",
+     "fecha": [
+      0
+     ],
+     "gps": "",
+     "foto": "rio-colombo",
+     "credito": "jeffbelmonte · CC BY 2.0"
+    },
+    {
+     "nome": "Mirante Dona Marta",
+     "tipo": "Vista",
+     "horas": 1.5,
+     "lat": -22.945,
+     "lon": -43.196,
+     "descricao": "Vista do Pão de Açúcar e da baía, com menos gente que o Corcovado.",
+     "fecha": [],
+     "gps": "",
+     "foto": "rio-marta",
+     "credito": "MKP27091961 · CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "id": "orlando",
+   "nome": "Orlando",
+   "sub": "Estados Unidos · parques e compras",
+   "sigla": "EUA",
+   "cor": "#02376B",
+   "lugares": [
+    {
+     "nome": "Magic Kingdom",
+     "tipo": "Parque",
+     "horas": 9.0,
+     "lat": 28.4177,
+     "lon": -81.5812,
+     "descricao": "O parque do castelo. É o dia mais cheio da viagem: chegue na abertura.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "EPCOT",
+     "tipo": "Parque",
+     "horas": 9.0,
+     "lat": 28.3747,
+     "lon": -81.5494,
+     "descricao": "Pavilhões dos países e atrações de tecnologia. Bom para comer bem.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Hollywood Studios",
+     "tipo": "Parque",
+     "horas": 9.0,
+     "lat": 28.3575,
+     "lon": -81.5583,
+     "descricao": "Guerra nas Estrelas e Toy Story. Atrações disputadas logo cedo.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Animal Kingdom",
+     "tipo": "Parque",
+     "horas": 8.0,
+     "lat": 28.3553,
+     "lon": -81.5901,
+     "descricao": "Safári de manhã e o mundo de Avatar. Fecha mais cedo que os outros.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Universal Studios",
+     "tipo": "Parque",
+     "horas": 9.0,
+     "lat": 28.475,
+     "lon": -81.468,
+     "descricao": "Cinema, simuladores e uma das áreas do Harry Potter.",
+     "fecha": [],
+     "gps": "Universal Studios Florida",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Islands of Adventure",
+     "tipo": "Parque",
+     "horas": 9.0,
+     "lat": 28.4711,
+     "lon": -81.4716,
+     "descricao": "As montanhas-russas mais fortes e o castelo de Hogwarts.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Epic Universe",
+     "tipo": "Parque",
+     "horas": 9.0,
+     "lat": 28.4735,
+     "lon": -81.448,
+     "descricao": "O parque mais novo da Universal, com mundos temáticos inteiros.",
+     "fecha": [],
+     "gps": "Universal Epic Universe, Orlando",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "SeaWorld",
+     "tipo": "Parque",
+     "horas": 8.0,
+     "lat": 28.4114,
+     "lon": -81.4617,
+     "descricao": "Vida marinha e montanhas-russas de respeito.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Volcano Bay",
+     "tipo": "Parque",
+     "horas": 7.0,
+     "lat": 28.4622,
+     "lon": -81.471,
+     "descricao": "Parque aquático da Universal, para o dia de descanso ativo.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Disney Springs",
+     "tipo": "Compras",
+     "horas": 3.0,
+     "lat": 28.3709,
+     "lon": -81.519,
+     "descricao": "Lojas, restaurantes e música ao vivo. Entrada gratuita.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Premium Outlets Vineland",
+     "tipo": "Compras",
+     "horas": 4.0,
+     "lat": 28.3871,
+     "lon": -81.493,
+     "descricao": "O outlet mais procurado pelos brasileiros.",
+     "fecha": [],
+     "gps": "Orlando Vineland Premium Outlets",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "ICON Park",
+     "tipo": "Passeio",
+     "horas": 2.5,
+     "lat": 28.4432,
+     "lon": -81.4686,
+     "descricao": "Roda-gigante e restaurantes na International Drive.",
+     "fecha": [],
+     "gps": "",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Lake Eola",
+     "tipo": "Passeio",
+     "horas": 1.5,
+     "lat": 28.544,
+     "lon": -81.373,
+     "descricao": "O parque do centro de Orlando, com pedalinhos em forma de cisne.",
+     "fecha": [],
+     "gps": "Lake Eola Park, Orlando",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Kennedy Space Center",
+     "tipo": "Passeio",
+     "horas": 8.0,
+     "lat": 28.5729,
+     "lon": -80.649,
+     "descricao": "A base da NASA, a cerca de uma hora de carro. Vale o dia inteiro.",
+     "fecha": [],
+     "gps": "Kennedy Space Center Visitor Complex, Florida",
+     "foto": null,
+     "credito": ""
+    }
+   ]
+  },
+  {
+   "id": "lisboa",
+   "nome": "Lisboa",
+   "sub": "Portugal · história, mirantes e mesa farta",
+   "sigla": "PT",
+   "cor": "#B45309",
+   "lugares": [
+    {
+     "nome": "Torre de Belém",
+     "tipo": "História",
+     "horas": 1.5,
+     "lat": 38.6916,
+     "lon": -9.216,
+     "descricao": "A torre à beira do Tejo, de onde saíam as caravelas.",
+     "fecha": [
+      1
+     ],
+     "gps": "",
+     "foto": "lis-torre",
+     "credito": "Lisbon Photoshoots · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Mosteiro dos Jerónimos",
+     "tipo": "História",
+     "horas": 2.0,
+     "lat": 38.6979,
+     "lon": -9.2068,
+     "descricao": "Obra-prima manuelina. Compre o ingresso antes para evitar fila.",
+     "fecha": [
+      1
+     ],
+     "gps": "",
+     "foto": "lis-jeronimos",
+     "credito": "Holger Uwe Schmitt · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Pastéis de Belém",
+     "tipo": "Sabor",
+     "horas": 1.0,
+     "lat": 38.6975,
+     "lon": -9.2032,
+     "descricao": "A casa original do pastel de nata, quentinho e com canela.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-pasteis",
+     "credito": "fw42 · CC BY 2.0"
+    },
+    {
+     "nome": "Castelo de São Jorge",
+     "tipo": "História",
+     "horas": 2.0,
+     "lat": 38.7139,
+     "lon": -9.1335,
+     "descricao": "Muralhas no alto da colina, com vista para a cidade toda.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-castelo",
+     "credito": "Wikimedia Commons · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Alfama",
+     "tipo": "Bairro",
+     "horas": 2.5,
+     "lat": 38.711,
+     "lon": -9.13,
+     "descricao": "Becos, roupas no varal e casas de fado. Para se perder a pé.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-alfama",
+     "credito": "dirk.olbertz · CC BY 2.0"
+    },
+    {
+     "nome": "Praça do Comércio",
+     "tipo": "Bairro",
+     "horas": 1.0,
+     "lat": 38.7075,
+     "lon": -9.1364,
+     "descricao": "A grande praça aberta para o rio, porta de entrada da Baixa.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-comercio",
+     "credito": "Deensel · CC BY 2.0"
+    },
+    {
+     "nome": "Elevador de Santa Justa",
+     "tipo": "Vista",
+     "horas": 1.0,
+     "lat": 38.7121,
+     "lon": -9.1394,
+     "descricao": "Elevador de ferro de 1902 que liga a Baixa ao Carmo.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-justa",
+     "credito": "Diego Delso · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Chiado e Bairro Alto",
+     "tipo": "Bairro",
+     "horas": 2.5,
+     "lat": 38.7107,
+     "lon": -9.1425,
+     "descricao": "Livrarias, cafés históricos e a noite mais animada de Lisboa.",
+     "fecha": [],
+     "gps": "Largo do Chiado, Lisboa",
+     "foto": "lis-chiado",
+     "credito": "Scalleja · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Time Out Market",
+     "tipo": "Sabor",
+     "horas": 1.5,
+     "lat": 38.7069,
+     "lon": -9.1458,
+     "descricao": "Mercado com bancas dos melhores cozinheiros da cidade.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-mercado",
+     "credito": "Osvaldo Gago · CC BY-SA 3.0"
+    },
+    {
+     "nome": "LX Factory",
+     "tipo": "Bairro",
+     "horas": 2.0,
+     "lat": 38.7034,
+     "lon": -9.1789,
+     "descricao": "Antiga fábrica com lojas, arte e restaurantes debaixo da ponte.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-lx",
+     "credito": "Bex Walton · CC BY 2.0"
+    },
+    {
+     "nome": "Miradouro da Senhora do Monte",
+     "tipo": "Vista",
+     "horas": 1.0,
+     "lat": 38.719,
+     "lon": -9.133,
+     "descricao": "O mirante mais alto, ótimo no fim da tarde.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-monte",
+     "credito": "Filipe Rocha · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Oceanário de Lisboa",
+     "tipo": "Família",
+     "horas": 3.0,
+     "lat": 38.7633,
+     "lon": -9.0937,
+     "descricao": "Um dos melhores aquários da Europa, no Parque das Nações.",
+     "fecha": [],
+     "gps": "",
+     "foto": "lis-oceanario",
+     "credito": "Shadowgate · CC BY 2.0"
+    },
+    {
+     "nome": "Sintra e Palácio da Pena",
+     "tipo": "Bate e volta",
+     "horas": 8.0,
+     "lat": 38.7876,
+     "lon": -9.3906,
+     "descricao": "Palácios coloridos na serra, a 40 minutos de trem. Dia inteiro.",
+     "fecha": [],
+     "gps": "Palácio Nacional da Pena, Sintra, Portugal",
+     "foto": "lis-pena",
+     "credito": "Singa Hitam · CC BY 2.0"
+    },
+    {
+     "nome": "Cascais",
+     "tipo": "Bate e volta",
+     "horas": 5.0,
+     "lat": 38.697,
+     "lon": -9.4215,
+     "descricao": "Vila de praia elegante, com trem beirando o mar.",
+     "fecha": [],
+     "gps": "Cascais, Portugal",
+     "foto": "lis-cascais",
+     "credito": "pedrik · CC BY 2.0"
+    }
+   ]
+  }
+ ]
+}
