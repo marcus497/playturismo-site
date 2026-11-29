@@ -1,0 +1,1 @@
+Fotos dos cartoes do roteiro. Origem e licenca de cada uma em destinos.json (campo credito).
