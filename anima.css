@@ -1,0 +1,60 @@
+/* Acabamento e movimento: o rastro laranja da marca vira barra de leitura, esteira e trilho dos passos. */
+.progresso{position:fixed;top:0;left:0;right:0;height:4px;background:var(--laranja);transform:scaleX(0);transform-origin:left;z-index:6;pointer-events:none}
+.topo{transition:box-shadow .25s}
+.topo.rolou{box-shadow:0 6px 24px rgba(1,36,72,.18)}
+.botao{transition:translate .18s cubic-bezier(.2,.8,.2,1),scale .18s cubic-bezier(.2,.8,.2,1),filter .18s}
+.botao:hover{translate:0 -2px}
+.botao:active{scale:.96}
+.abertura h1 .pal{display:inline-block}
+.play-fundo{position:absolute;right:-5%;top:50%;width:min(48vw,540px);height:auto;translate:0 -50%;pointer-events:none}
+@media (max-width:860px){.play-fundo{width:78vw;right:-30%;top:auto;bottom:-12%;translate:none}}
+
+/* esteira de serviços */
+.esteira{background:var(--laranja);color:#012448;overflow:hidden;padding:14px 0;font-family:var(--titulo);font-weight:700;font-size:1.05rem;white-space:nowrap}
+.esteira .fita{display:inline-flex;animation:corre 40s linear infinite}
+.esteira span{display:inline-flex;align-items:center}
+.esteira span::after{content:"";width:0;height:0;border-left:11px solid #fff;border-block:7px solid transparent;margin:0 26px}
+@media (hover:hover){.esteira:hover .fita{animation-play-state:paused}}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* como funciona */
+.passos{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-top:36px}
+.trilho{position:absolute;top:0;left:0;right:0;height:10px;border-radius:999px;background:var(--linha);overflow:hidden}
+.trilho i{position:absolute;inset:0;border-radius:999px;background:var(--laranja);transform-origin:left}
+.passo b{display:block;font-family:var(--titulo);font-size:2.8rem;font-weight:800;color:var(--laranja);line-height:1;font-variant-numeric:tabular-nums}
+.passo h3{margin-top:10px}
+.passo p{color:var(--tinta-suave);margin-top:6px;max-width:38ch}
+@media (max-width:720px){.passos{grid-template-columns:1fr;padding-top:0;padding-left:32px}
+  .trilho{bottom:0;right:auto;width:10px;height:auto}.trilho i{transform-origin:top}}
+
+/* cartões de promoção */
+.promo{transition:translate .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.promo .capa::after{transition:width .4s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.promo:hover{translate:0 -6px;box-shadow:0 18px 40px rgba(1,36,72,.2)}.promo:hover .capa::after{width:74%}}
+
+@media (prefers-reduced-motion:reduce){.esteira .fita{animation:none}.botao,.promo,.promo .capa::after{transition:none}}
+.prova b{min-width:4.3ch}
+
+/* Identidade: clima de revista de viagem. Títulos com serifa e uma palavra em destaque, fundo quente, mais respiro. */
+:root{--serifa:"Fraunces",Georgia,"Times New Roman",serif;--papel:#FBFAF5;--destaque:#C75300}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--destaque:#FF8A3D}}
+:root[data-theme="dark"]{--destaque:#FF8A3D}
+h1,h2,h3{font-family:var(--serifa);font-weight:600;letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,4.6vw,2.8rem)}
+h3{font-size:1.25rem}
+.abertura h1{font-weight:600;font-size:clamp(2.5rem,6.6vw,4.6rem)}
+h2 em,.abertura h1 em{font-style:italic;font-weight:500}
+h2 em{color:var(--destaque)}
+.cotacao h2 em{color:var(--sol)}
+.olho{font-family:var(--titulo);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-suave)}
+.cotacao .olho{color:#BFD0E3}
+section{padding:88px 0}
+@media (max-width:720px){section{padding:60px 0}}
+.passo b{font-family:var(--serifa);font-weight:500;font-style:italic}
+
+/* Logo com presença: grande no topo da página, encolhe ao rolar para não tomar a tela. */
+.marca svg{height:96px;width:122px;transition:height .25s cubic-bezier(.2,.8,.2,1),width .25s cubic-bezier(.2,.8,.2,1)}
+.topo.rolou .marca svg{height:62px;width:79px}
+@media (max-width:720px){.marca svg{height:76px;width:97px}.topo.rolou .marca svg{height:52px;width:66px}}
+footer svg{height:110px;width:140px}
+@media (prefers-reduced-motion:reduce){.marca svg{transition:none}}
