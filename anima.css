@@ -58,3 +58,24 @@ section{padding:88px 0}
 @media (max-width:720px){.marca svg{height:76px;width:97px}.topo.rolou .marca svg{height:52px;width:66px}}
 footer svg{height:110px;width:140px}
 @media (prefers-reduced-motion:reduce){.marca svg{transition:none}}
+
+/* contatos diretos */
+.gente{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:8px 0 14px}
+.pessoa{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);color:inherit;text-decoration:none;transition:translate .2s,background .2s}
+.pessoa:hover{translate:0 -3px;background:rgba(255,255,255,.14)}
+.pessoa .inicial{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--laranja);color:#fff;font-family:var(--titulo);font-weight:800;font-size:1.25rem}
+.pessoa .quem strong{display:block;font-size:1.1rem}
+.pessoa .quem small{opacity:.8}
+.pessoa .chamar{grid-column:1/-1;font-family:var(--titulo);font-weight:700;color:#7CF29A;font-size:.95rem}
+.obrigado{opacity:.85;max-width:70ch;margin-bottom:26px}
+.ou-monte{margin:0 0 14px}
+/* videos do canal */
+.dutra{margin-top:34px;padding-top:28px;border-top:1px solid var(--linha)}
+.dutra-topo{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.dutra-topo p{color:var(--tinta-suave);max-width:60ch;margin-top:4px}
+.capas{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,190px);gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x proximity}
+.capa{scroll-snap-align:start;display:block;color:inherit;text-decoration:none}
+.capa img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:#0b2a4a;display:block;transition:translate .2s}
+.capa:hover img{translate:0 -4px}
+.capa span{display:block;margin-top:8px;font-weight:600;font-size:.92rem;line-height:1.3}
+.cotacao .ou-monte{color:#fff}

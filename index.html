@@ -198,6 +198,10 @@ footer a{color:#fff}
   <article class="dica"><span class="tema">Documentos</span><div><h3>Confira a validade do passaporte na hora de comprar</h3><p>Muitos países pedem pelo menos seis meses de validade a contar da data da viagem. Em viagens pela América do Sul, o documento de identidade precisa estar em bom estado e ter menos de dez anos.</p></div></article>
   <article class="dica"><span class="tema">Aeroporto</span><div><h3>Voo alterado: peça tudo por escrito</h3><p>Atraso, cancelamento ou troca de horário dão direito a assistência da companhia. Peça a declaração do ocorrido no balcão e guarde os comprovantes de gastos.</p></div></article>
   <article class="dica"><span class="tema">Dinheiro</span><div><h3>Leve mais de uma forma de pagamento</h3><p>Um cartão internacional, um segundo cartão de reserva e um pouco de dinheiro em espécie. Avise o banco da viagem para o cartão não ser bloqueado no primeiro uso.</p></div></article>
+  <div class="dutra" id="dutra" hidden>
+    <div class="dutra-topo"><div><span class="olho">Em vídeo</span><h3>Dutra pelo mundo</h3><p>Dicas rápidas do Marcus Dutra, que trabalha com turismo desde 1989. Toque numa capa para assistir.</p></div><a class="botao pequeno vazado" href="https://www.youtube.com/@dutrapelomundo" target="_blank" rel="noopener">Ver o canal</a></div>
+    <div class="capas" id="capas"></div>
+  </div>
 </div></section>
 
 <section id="empresas"><div class="faixa">
@@ -211,7 +215,14 @@ footer a{color:#fff}
 </div></section>
 
 <section id="cotacao" class="cotacao"><div class="faixa">
-  <div class="sobre-titulo"><span class="olho">Fale com a gente</span><h2>Peça sua <em>cotação</em></h2><p>Preencha o básico. O pedido vai direto para o WhatsApp de um consultor da Play Turismo.</p></div>
+  <div class="sobre-titulo"><span class="olho">Fale com a gente</span><h2>Peça sua <em>cotação</em></h2><p>Escolha com quem falar ou monte o pedido logo abaixo. Nos dois casos, a conversa abre no seu WhatsApp.</p></div>
+  <div class="gente" id="gente">
+    <a class="pessoa" data-zap="5561993148486" data-nome="Célia" target="_blank" rel="noopener"><span class="inicial">C</span><span class="quem"><strong>Célia</strong><small>Viagens a lazer</small></span><span class="chamar">Chamar no WhatsApp</span></a>
+    <a class="pessoa" data-zap="5561981687173" data-nome="Neide" target="_blank" rel="noopener"><span class="inicial">N</span><span class="quem"><strong>Neide</strong><small>Grupos e cruzeiros</small></span><span class="chamar">Chamar no WhatsApp</span></a>
+    <a class="pessoa" data-zap="5561983777737" data-nome="Marcus" target="_blank" rel="noopener"><span class="inicial">M</span><span class="quem"><strong>Marcus</strong><small>Viagens de empresas</small></span><span class="chamar">Chamar no WhatsApp</span></a>
+  </div>
+  <p class="obrigado">Obrigado pela visita. Atendemos de segunda a sexta, das 9h às 18h30, e aos sábados, das 9h às 13h. Fora desse horário, deixe a mensagem que a gente responde assim que abrir.</p>
+  <h3 class="ou-monte">Ou monte seu pedido de cotação</h3>
   <form id="form-cotacao" novalidate>
     <label>Seu nome<input id="c-nome" required autocomplete="name"></label>
     <label>Seu WhatsApp<input id="c-fone" inputmode="tel" placeholder="(61) 90000-0000" autocomplete="tel"></label>
@@ -246,6 +257,23 @@ footer a{color:#fff}
 <script defer src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js"></script>
 <script defer src="anima.js"></script>
 
+<script>
+document.querySelectorAll(".pessoa").forEach(a=>{a.href="https://wa.me/"+a.dataset.zap+"?text="+encodeURIComponent("Olá, "+a.dataset.nome+"! Vim pelo site da Play Turismo e gostaria de falar sobre uma viagem.");});
+fetch("videos.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(lista=>{
+  if(!Array.isArray(lista)||!lista.length) return;
+  const caixa=document.getElementById("capas");
+  lista.slice(0,12).forEach(v=>{
+    if(!v||!/^[\w-]{6,20}$/.test(v.id||"")) return;
+    const a=document.createElement("a"); a.className="capa"; a.target="_blank"; a.rel="noopener";
+    a.href=(v.curto?"https://www.youtube.com/shorts/":"https://www.youtube.com/watch?v=")+v.id;
+    const img=document.createElement("img"); img.loading="lazy"; img.alt=""; img.src="https://i.ytimg.com/vi/"+v.id+"/oar2.jpg";
+    img.onerror=()=>{img.onerror=null;img.src="https://i.ytimg.com/vi/"+v.id+"/hqdefault.jpg";};
+    const t=document.createElement("span"); t.textContent=v.titulo||"Assistir";
+    a.append(img,t); caixa.append(a);
+  });
+  if(caixa.children.length) document.getElementById("dutra").hidden=false;
+}).catch(()=>{});
+</script>
 <script>
 const ZAP={ "Lazer":["5561993148486","Célia, lazer, (61) 99314-8486"], "Empresa":["5561983777737","Marcus, empresas, (61) 98377-7737"], "Grupo ou cruzeiro":["5561981687173","Neide, grupos, (61) 98168-7173"] };
 const v=id=>document.getElementById(id).value.trim();
