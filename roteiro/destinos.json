@@ -180,7 +180,8 @@
      "foto": "rio-marta",
      "credito": "MKP27091961 · CC BY-SA 3.0"
     }
-   ]
+   ],
+   "pais": "Brasil"
   },
   {
    "id": "orlando",
@@ -357,7 +358,8 @@
      "foto": null,
      "credito": ""
     }
-   ]
+   ],
+   "pais": "Estados Unidos"
   },
   {
    "id": "lisboa",
@@ -537,6 +539,547 @@
      "gps": "Cascais, Portugal",
      "foto": "lis-cascais",
      "credito": "pedrik · CC BY 2.0"
+    }
+   ],
+   "pais": "Portugal"
+  },
+  {
+   "id": "gramado-canela",
+   "nome": "Gramado e Canela",
+   "sub": "Brasil · serra, chocolate e Natal Luz",
+   "pais": "Brasil",
+   "sigla": "RS",
+   "cor": "#9A1B1B",
+   "lugares": [
+    {
+     "nome": "Rua Coberta",
+     "tipo": "Passeio",
+     "horas": 1.5,
+     "lat": -29.3789,
+     "lon": -50.8757,
+     "descricao": "O ponto de encontro de Gramado, com cafés e música. No fim do ano recebe a programação do Natal Luz.",
+     "fecha": [],
+     "gps": "Rua Coberta, Gramado",
+     "foto": "gra-rua-coberta",
+     "credito": "Larissa Fraga · CC BY 3.0"
+    },
+    {
+     "nome": "Igreja Matriz São Pedro",
+     "tipo": "História",
+     "horas": 1.0,
+     "lat": -29.3777,
+     "lon": -50.8745,
+     "descricao": "A igreja de pedra no coração da cidade. À noite, iluminada, rende uma das fotos mais bonitas.",
+     "fecha": [],
+     "gps": "Igreja Matriz São Pedro, Gramado",
+     "foto": "gra-matriz",
+     "credito": "Abtessari · Public domain"
+    },
+    {
+     "nome": "Fonte do Amor Eterno",
+     "tipo": "Passeio",
+     "horas": 0.5,
+     "lat": -29.3781,
+     "lon": -50.8748,
+     "descricao": "Ao lado da igreja, é onde os casais prendem um cadeado. Parada rápida e cheia de gente.",
+     "fecha": [],
+     "gps": "Fonte do Amor Eterno, Gramado",
+     "foto": "gra-fonte",
+     "credito": "Lúcia Bischoff · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Lago Negro",
+     "tipo": "Natureza",
+     "horas": 1.5,
+     "lat": -29.3948,
+     "lon": -50.878,
+     "descricao": "Lago cercado de pinheiros, com pedalinho e caminhada em volta. Melhor de manhã, com menos movimento.",
+     "fecha": [],
+     "gps": "Lago Negro, Gramado",
+     "foto": "gra-lago-negro",
+     "credito": "Yeuxpapilon · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Mini Mundo",
+     "tipo": "Família",
+     "horas": 2.0,
+     "lat": -29.3855,
+     "lon": -50.8687,
+     "descricao": "Uma cidade inteira em miniatura, ao ar livre. Abre todos os dias; vá na abertura para ver sem fila.",
+     "fecha": [],
+     "gps": "Mini Mundo, Gramado",
+     "foto": "gra-mini-mundo",
+     "credito": "Érico · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Pórtico de Gramado",
+     "tipo": "Vista",
+     "horas": 0.5,
+     "lat": -29.3672,
+     "lon": -50.8775,
+     "descricao": "A entrada clássica da cidade pela estrada de Nova Petrópolis. Foto obrigatória de quem chega.",
+     "fecha": [],
+     "gps": "Pórtico Via Nova Petrópolis, Gramado",
+     "foto": "gra-portico",
+     "credito": "Larissa Fraga · CC BY 3.0"
+    },
+    {
+     "nome": "Fábricas de chocolate",
+     "tipo": "Sabor",
+     "horas": 1.5,
+     "lat": -29.374,
+     "lon": -50.87,
+     "descricao": "Gramado tem várias fábricas com visita e degustação ao longo da Avenida das Hortênsias. Escolha uma e prove sem pressa.",
+     "fecha": [],
+     "gps": "Avenida das Hortênsias, Gramado",
+     "foto": "gra-chocolate",
+     "credito": "MTur Destinos · Public domain"
+    },
+    {
+     "nome": "Le Jardin Parque de Lavanda",
+     "tipo": "Natureza",
+     "horas": 1.5,
+     "lat": -29.369,
+     "lon": -50.906,
+     "descricao": "Jardins, lavandas e um café gostoso. Passeio calmo, bom para a tarde.",
+     "fecha": [],
+     "gps": "Le Jardin Parque de Lavanda, Gramado",
+     "foto": "gra-lavanda",
+     "credito": "Lúcia Bischoff · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Snowland",
+     "tipo": "Parque",
+     "horas": 7.0,
+     "lat": -29.347,
+     "lon": -50.923,
+     "descricao": "Parque de neve coberto, com esqui, patinação e trenó. Pede o dia quase todo; confira o horário no site antes de ir.",
+     "fecha": [],
+     "gps": "Snowland, Gramado",
+     "foto": "gra-snowland",
+     "credito": "MTur Destinos · Public domain"
+    },
+    {
+     "nome": "Catedral de Pedra",
+     "tipo": "História",
+     "horas": 1.0,
+     "lat": -29.3638,
+     "lon": -50.8127,
+     "descricao": "O cartão-postal de Canela, com torre de 65 metros. À noite tem iluminação especial.",
+     "fecha": [],
+     "gps": "Catedral de Pedra, Canela",
+     "foto": "gra-catedral",
+     "credito": "Rosanetur · CC BY 2.0"
+    },
+    {
+     "nome": "Parque do Caracol",
+     "tipo": "Natureza",
+     "horas": 3.0,
+     "lat": -29.3115,
+     "lon": -50.854,
+     "descricao": "A cascata de 131 metros vista do mirante. Abre todos os dias, mas fecha em alguns dias de manutenção: confira o site antes.",
+     "fecha": [],
+     "gps": "Parque do Caracol, Canela",
+     "foto": "gra-caracol",
+     "credito": "Fernando Schultz Aldado · Public domain"
+    },
+    {
+     "nome": "Mundo a Vapor e Roda Canela",
+     "tipo": "Família",
+     "horas": 2.0,
+     "lat": -29.366,
+     "lon": -50.83,
+     "descricao": "O parque da locomotiva na fachada reabriu em 2026 com salas novas e roda-gigante. A visita é em grupos; confira dias e horários no site.",
+     "fecha": [],
+     "gps": "Mundo a Vapor, Canela",
+     "foto": "",
+     "credito": ""
+    },
+    {
+     "nome": "Alpen Park",
+     "tipo": "Parque",
+     "horas": 4.0,
+     "lat": -29.326,
+     "lon": -50.825,
+     "descricao": "Parque de aventura com trenó na montanha, tirolesa e montanha-russa. Bom para meio dia com crianças maiores.",
+     "fecha": [],
+     "gps": "Alpen Park, Canela",
+     "foto": "",
+     "credito": ""
+    },
+    {
+     "nome": "Vale dos Vinhedos",
+     "tipo": "Bate e volta",
+     "horas": 9.0,
+     "lat": -29.17,
+     "lon": -51.56,
+     "descricao": "Vinícolas, almoço colonial e paisagem de parreirais em Bento Gonçalves, a cerca de duas horas de estrada. Dia inteiro.",
+     "fecha": [],
+     "gps": "Vale dos Vinhedos, Bento Gonçalves",
+     "foto": "gra-vinhedos",
+     "credito": "Felipe Valduga · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "porto-de-galinhas",
+   "nome": "Porto de Galinhas e Recife",
+   "sub": "Brasil · piscinas naturais, praia e história",
+   "pais": "Brasil",
+   "sigla": "PE",
+   "cor": "#0E7C86",
+   "lugares": [
+    {
+     "nome": "Piscinas naturais de Porto de Galinhas",
+     "tipo": "Praia",
+     "horas": 3.0,
+     "lat": -8.5075,
+     "lon": -35.0,
+     "descricao": "O passeio de jangada até os peixinhos, na frente da vila. Depende da maré baixa: confira a tábua de marés antes de marcar o dia.",
+     "fecha": [],
+     "gps": "Piscinas Naturais de Porto de Galinhas",
+     "foto": "pdg-piscinas",
+     "credito": "Jobosco · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Vila de Porto de Galinhas",
+     "tipo": "Bairro",
+     "horas": 2.0,
+     "lat": -8.506,
+     "lon": -35.004,
+     "descricao": "Ruas de pedestre com lojinhas, restaurantes e as galinhas coloridas. Melhor no fim da tarde e à noite.",
+     "fecha": [],
+     "gps": "Vila de Porto de Galinhas, Ipojuca",
+     "foto": "pdg-vila",
+     "credito": "Henrique Pinto · CC BY 2.0"
+    },
+    {
+     "nome": "Projeto Hippocampus",
+     "tipo": "Família",
+     "horas": 1.0,
+     "lat": -8.5055,
+     "lon": -35.0035,
+     "descricao": "Centro de conservação do cavalo-marinho, pertinho da vila. Visita curta que as crianças adoram.",
+     "fecha": [],
+     "gps": "Projeto Hippocampus, Porto de Galinhas",
+     "foto": "",
+     "credito": ""
+    },
+    {
+     "nome": "Praia de Muro Alto",
+     "tipo": "Praia",
+     "horas": 4.0,
+     "lat": -8.43,
+     "lon": -34.978,
+     "descricao": "Uma piscina de mar calmo protegida por recifes, boa para crianças e para caiaque. Mais bonita na maré baixa.",
+     "fecha": [],
+     "gps": "Praia de Muro Alto, Ipojuca",
+     "foto": "pdg-muro-alto",
+     "credito": "Eduardo Marquetti · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Praia do Cupe",
+     "tipo": "Praia",
+     "horas": 3.0,
+     "lat": -8.47,
+     "lon": -34.988,
+     "descricao": "Faixa larga de areia e mar mais aberto, com trechos tranquilos entre a vila e Muro Alto.",
+     "fecha": [],
+     "gps": "Praia do Cupe, Ipojuca",
+     "foto": "pdg-cupe",
+     "credito": "Vi Neves · CC BY 2.0"
+    },
+    {
+     "nome": "Pontal de Maracaípe",
+     "tipo": "Natureza",
+     "horas": 3.0,
+     "lat": -8.538,
+     "lon": -35.008,
+     "descricao": "Onde o rio encontra o mar. Passeio de jangada no mangue e um dos melhores pores do sol da região.",
+     "fecha": [],
+     "gps": "Pontal de Maracaípe, Ipojuca",
+     "foto": "pdg-maracaipe",
+     "credito": "FWehby · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Praia dos Carneiros",
+     "tipo": "Bate e volta",
+     "horas": 8.0,
+     "lat": -8.705,
+     "lon": -35.079,
+     "descricao": "A praia da igrejinha na areia, em Tamandaré, a cerca de uma hora. Dia inteiro; na maré baixa aparecem as piscinas e os bancos de areia.",
+     "fecha": [],
+     "gps": "Praia dos Carneiros, Tamandaré",
+     "foto": "pdg-carneiros",
+     "credito": "Felipe Santiago · CC BY 2.0"
+    },
+    {
+     "nome": "Praia de Calhetas",
+     "tipo": "Praia",
+     "horas": 3.0,
+     "lat": -8.344,
+     "lon": -34.945,
+     "descricao": "Enseada pequena entre pedras, no Cabo de Santo Agostinho, no caminho para o Recife. Chegue cedo, enche rápido.",
+     "fecha": [],
+     "gps": "Praia de Calhetas, Cabo de Santo Agostinho",
+     "foto": "pdg-calhetas",
+     "credito": "ZitoJúnior · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Marco Zero e Recife Antigo",
+     "tipo": "História",
+     "horas": 2.5,
+     "lat": -8.0631,
+     "lon": -34.8711,
+     "descricao": "O ponto de partida da cidade, com os casarões, a Rua do Bom Jesus e o artesanato. Dá para fazer tudo a pé.",
+     "fecha": [],
+     "gps": "Marco Zero, Recife",
+     "foto": "pdg-marco-zero",
+     "credito": "Wilfredor · CC0"
+    },
+    {
+     "nome": "Paço do Frevo",
+     "tipo": "Cultura",
+     "horas": 1.5,
+     "lat": -8.0615,
+     "lon": -34.8715,
+     "descricao": "Museu vivo do frevo, no Recife Antigo. Fecha às segundas.",
+     "fecha": [
+      1
+     ],
+     "gps": "Paço do Frevo, Recife",
+     "foto": "pdg-frevo",
+     "credito": "Boaventuravinicius · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Instituto Ricardo Brennand",
+     "tipo": "Cultura",
+     "horas": 3.0,
+     "lat": -8.066,
+     "lon": -34.964,
+     "descricao": "Castelo com armaduras, pinturas e jardins. Abre de terça a domingo, só à tarde, das 13h às 17h.",
+     "fecha": [
+      1
+     ],
+     "gps": "Instituto Ricardo Brennand, Recife",
+     "foto": "pdg-irb",
+     "credito": "Wilfredor · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Oficina Francisco Brennand",
+     "tipo": "Cultura",
+     "horas": 2.0,
+     "lat": -8.053,
+     "lon": -34.97,
+     "descricao": "As esculturas de cerâmica do artista, numa antiga fábrica cercada de mata. Fecha às segundas; combine com o Instituto no mesmo dia.",
+     "fecha": [
+      1
+     ],
+     "gps": "Oficina Francisco Brennand, Recife",
+     "foto": "pdg-oficina",
+     "credito": "Lais Castro · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Olinda e Alto da Sé",
+     "tipo": "História",
+     "horas": 3.5,
+     "lat": -8.013,
+     "lon": -34.851,
+     "descricao": "Ladeiras, igrejas e a vista do Recife lá de cima. Prove a tapioca do Alto da Sé no fim da tarde.",
+     "fecha": [],
+     "gps": "Alto da Sé, Olinda",
+     "foto": "pdg-olinda",
+     "credito": "Adam Jones, Ph.D. · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Praia de Boa Viagem",
+     "tipo": "Praia",
+     "horas": 2.0,
+     "lat": -8.13,
+     "lon": -34.9,
+     "descricao": "A orla mais famosa do Recife, boa para caminhar e tomar água de coco. Respeite as placas: banho só nos trechos protegidos pelos recifes.",
+     "fecha": [],
+     "gps": "Praia de Boa Viagem, Recife",
+     "foto": "pdg-boa-viagem",
+     "credito": "Matti Blume · CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": "maceio",
+   "nome": "Maceió",
+   "sub": "Brasil · mar verde, jangadas e praias de Alagoas",
+   "pais": "Brasil",
+   "sigla": "AL",
+   "cor": "#1F7A3F",
+   "lugares": [
+    {
+     "nome": "Praia de Pajuçara e piscinas naturais",
+     "tipo": "Praia",
+     "horas": 3.0,
+     "lat": -9.67,
+     "lon": -35.713,
+     "descricao": "O passeio de jangada até as piscinas, a dois quilômetros da areia. Depende da maré baixa: confira a tábua de marés antes de marcar o dia.",
+     "fecha": [],
+     "gps": "Praia de Pajuçara, Maceió",
+     "foto": "mcz-pajucara",
+     "credito": "Marinelson Almeida · CC BY 2.0"
+    },
+    {
+     "nome": "Praia de Ponta Verde",
+     "tipo": "Praia",
+     "horas": 3.0,
+     "lat": -9.663,
+     "lon": -35.696,
+     "descricao": "A praia mais querida da cidade, com mar calmo, coqueiros e o farol. Boa para o primeiro dia.",
+     "fecha": [],
+     "gps": "Praia de Ponta Verde, Maceió",
+     "foto": "mcz-ponta-verde",
+     "credito": "Original: André Lage Freitas Derivative work: Wilfredor Deri · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Praia de Jatiúca",
+     "tipo": "Praia",
+     "horas": 2.0,
+     "lat": -9.65,
+     "lon": -35.699,
+     "descricao": "Mar um pouco mais agitado e calçadão para caminhar e pedalar. Boa no fim da tarde.",
+     "fecha": [],
+     "gps": "Praia de Jatiúca, Maceió",
+     "foto": "mcz-jatiuca",
+     "credito": "Maila Salmazzi · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Feirinha de artesanato de Pajuçara",
+     "tipo": "Compras",
+     "horas": 1.5,
+     "lat": -9.669,
+     "lon": -35.717,
+     "descricao": "Rendas, bordado filé e lembranças na orla. Melhor à noite, depois da praia.",
+     "fecha": [],
+     "gps": "Pavilhão do Artesanato, Pajuçara, Maceió",
+     "foto": "",
+     "credito": ""
+    },
+    {
+     "nome": "Pontal da Barra",
+     "tipo": "Compras",
+     "horas": 2.0,
+     "lat": -9.7,
+     "lon": -35.78,
+     "descricao": "O bairro das rendeiras do filé, à beira da lagoa. De lá saem os passeios de barco pelas ilhas, com pôr do sol.",
+     "fecha": [],
+     "gps": "Pontal da Barra, Maceió",
+     "foto": "mcz-pontal",
+     "credito": "Rveralli · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Praia de Ipioca",
+     "tipo": "Praia",
+     "horas": 5.0,
+     "lat": -9.523,
+     "lon": -35.605,
+     "descricao": "Praia tranquila ao norte, com coqueiral e clubes de praia. Mais vazia que as da cidade.",
+     "fecha": [],
+     "gps": "Praia de Ipioca, Maceió",
+     "foto": "mcz-ipioca",
+     "credito": "Cícero R. C. Omena · CC BY 2.0"
+    },
+    {
+     "nome": "Piscinas naturais de Paripueira",
+     "tipo": "Praia",
+     "horas": 4.0,
+     "lat": -9.465,
+     "lon": -35.552,
+     "descricao": "Piscinas mais vazias que as de Pajuçara, a quarenta minutos da cidade. Depende da maré baixa: confira a tábua de marés antes de marcar o dia.",
+     "fecha": [],
+     "gps": "Paripueira, Alagoas",
+     "foto": "mcz-paripueira",
+     "credito": "Naaliel Corrêa de Oliveira Lima · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Praia do Francês",
+     "tipo": "Praia",
+     "horas": 5.0,
+     "lat": -9.77,
+     "lon": -35.84,
+     "descricao": "Metade mar calmo protegido por recifes, metade onda para surfe. Estrutura completa de barracas.",
+     "fecha": [],
+     "gps": "Praia do Francês, Marechal Deodoro",
+     "foto": "mcz-frances",
+     "credito": "André Lage Freitas · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Marechal Deodoro",
+     "tipo": "História",
+     "horas": 2.0,
+     "lat": -9.71,
+     "lon": -35.895,
+     "descricao": "A primeira capital de Alagoas, com igrejas e conventos do período colonial. Combina com a Praia do Francês no mesmo dia.",
+     "fecha": [],
+     "gps": "Centro Histórico de Marechal Deodoro",
+     "foto": "mcz-marechal",
+     "credito": "Wilson Dias/ABr · CC BY 3.0 br"
+    },
+    {
+     "nome": "Praia do Gunga",
+     "tipo": "Praia",
+     "horas": 7.0,
+     "lat": -9.856,
+     "lon": -35.902,
+     "descricao": "O coqueiral a perder de vista e as falésias coloridas, com passeio de bugue. Dia inteiro.",
+     "fecha": [],
+     "gps": "Praia do Gunga, Roteiro, Alagoas",
+     "foto": "mcz-gunga",
+     "credito": "Beto Quissak · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Dunas de Marapé",
+     "tipo": "Bate e volta",
+     "horas": 8.0,
+     "lat": -10.01,
+     "lon": -36.018,
+     "descricao": "Travessia de barco pelo rio até a praia entre dunas, com almoço incluído na maioria dos passeios. Dia inteiro.",
+     "fecha": [],
+     "gps": "Dunas de Marapé, Jequiá da Praia",
+     "foto": "mcz-marape",
+     "credito": "Maila Salmazzi · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Maragogi",
+     "tipo": "Bate e volta",
+     "horas": 10.0,
+     "lat": -9.012,
+     "lon": -35.222,
+     "descricao": "As Galés, as piscinas naturais mais famosas do litoral, a duas horas e meia. Só vale em dia de maré baixa: confira a tábua antes de marcar.",
+     "fecha": [],
+     "gps": "Maragogi, Alagoas",
+     "foto": "mcz-maragogi",
+     "credito": "Marinelson Almeida · CC BY 2.0"
+    },
+    {
+     "nome": "São Miguel dos Milagres",
+     "tipo": "Bate e volta",
+     "horas": 9.0,
+     "lat": -9.266,
+     "lon": -35.373,
+     "descricao": "A Rota Ecológica, com praias quase desertas e piscinas naturais. Mais bonito na maré baixa.",
+     "fecha": [],
+     "gps": "São Miguel dos Milagres, Alagoas",
+     "foto": "mcz-milagres",
+     "credito": "Beto Quissak · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Foz do Rio São Francisco",
+     "tipo": "Bate e volta",
+     "horas": 10.0,
+     "lat": -10.406,
+     "lon": -36.434,
+     "descricao": "Passeio de barco saindo de Piaçabuçu até o encontro do Velho Chico com o mar, entre dunas. Dia inteiro, com parada em Penedo.",
+     "fecha": [],
+     "gps": "Piaçabuçu, Alagoas",
+     "foto": "mcz-sao-francisco",
+     "credito": "Oona · CC BY-SA 3.0"
     }
    ]
   }
