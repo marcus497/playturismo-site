@@ -181,7 +181,8 @@
      "credito": "MKP27091961 · CC BY-SA 3.0"
     }
    ],
-   "pais": "Brasil"
+   "pais": "Brasil",
+   "destaque": false
   },
   {
    "id": "orlando",
@@ -343,8 +344,8 @@
      "descricao": "O parque do centro de Orlando, com pedalinhos em forma de cisne.",
      "fecha": [],
      "gps": "Lake Eola Park, Orlando",
-     "foto": null,
-     "credito": ""
+     "foto": "orl-eola",
+     "credito": "Michael Rivera · CC BY-SA 4.0"
     },
     {
      "nome": "Kennedy Space Center",
@@ -359,7 +360,8 @@
      "credito": ""
     }
    ],
-   "pais": "Estados Unidos"
+   "pais": "Estados Unidos",
+   "destaque": false
   },
   {
    "id": "lisboa",
@@ -541,7 +543,8 @@
      "credito": "pedrik · CC BY 2.0"
     }
    ],
-   "pais": "Portugal"
+   "pais": "Portugal",
+   "destaque": false
   },
   {
    "id": "gramado-canela",
@@ -719,7 +722,8 @@
      "foto": "gra-vinhedos",
      "credito": "Felipe Valduga · CC BY 2.0"
     }
-   ]
+   ],
+   "destaque": true
   },
   {
    "id": "porto-de-galinhas",
@@ -903,7 +907,8 @@
      "foto": "pdg-boa-viagem",
      "credito": "Matti Blume · CC BY-SA 4.0"
     }
-   ]
+   ],
+   "destaque": true
   },
   {
    "id": "maceio",
@@ -1081,7 +1086,9 @@
      "foto": "mcz-sao-francisco",
      "credito": "Oona · CC BY-SA 3.0"
     }
-   ]
+   ],
+   "destaque": true
   }
- ]
+ ],
+ "destaque_titulo": "Em alta nas férias"
 }
