@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-12-04",
  "destinos": [
   {
    "id": "rio-de-janeiro",
@@ -11,7 +11,7 @@
     {
      "nome": "Cristo Redentor",
      "tipo": "Vista",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -22.9519,
      "lon": -43.2105,
      "descricao": "O cartão-postal do Brasil, no alto do Corcovado. Vá cedo para fugir da fila e das nuvens.",
@@ -23,7 +23,7 @@
     {
      "nome": "Pão de Açúcar",
      "tipo": "Vista",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -22.9492,
      "lon": -43.1545,
      "descricao": "O bondinho sobe em duas etapas. O fim de tarde lá de cima é dos mais bonitos da cidade.",
@@ -35,7 +35,7 @@
     {
      "nome": "Praia de Copacabana",
      "tipo": "Praia",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -22.9711,
      "lon": -43.1822,
      "descricao": "Calçadão, quiosques e o mar. Boa para caminhar de manhã cedo.",
@@ -47,7 +47,7 @@
     {
      "nome": "Praia de Ipanema",
      "tipo": "Praia",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -22.9868,
      "lon": -43.205,
      "descricao": "A praia mais charmosa do Rio. O pôr do sol no Arpoador costuma ganhar aplausos.",
@@ -95,7 +95,7 @@
     {
      "nome": "Escadaria Selarón",
      "tipo": "Cultura",
-     "horas": 1.0,
+     "horas": 1,
      "lat": -22.9153,
      "lon": -43.179,
      "descricao": "Os degraus de azulejos coloridos entre a Lapa e Santa Teresa.",
@@ -145,7 +145,7 @@
     {
      "nome": "Maracanã",
      "tipo": "Esporte",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -22.9121,
      "lon": -43.2302,
      "descricao": "Visita guiada ao estádio: vestiário, túnel e beira do gramado.",
@@ -194,7 +194,7 @@
     {
      "nome": "Magic Kingdom",
      "tipo": "Parque",
-     "horas": 9.0,
+     "horas": 9,
      "lat": 28.4177,
      "lon": -81.5812,
      "descricao": "O parque do castelo. É o dia mais cheio da viagem: chegue na abertura.",
@@ -206,7 +206,7 @@
     {
      "nome": "EPCOT",
      "tipo": "Parque",
-     "horas": 9.0,
+     "horas": 9,
      "lat": 28.3747,
      "lon": -81.5494,
      "descricao": "Pavilhões dos países e atrações de tecnologia. Bom para comer bem.",
@@ -218,7 +218,7 @@
     {
      "nome": "Hollywood Studios",
      "tipo": "Parque",
-     "horas": 9.0,
+     "horas": 9,
      "lat": 28.3575,
      "lon": -81.5583,
      "descricao": "Guerra nas Estrelas e Toy Story. Atrações disputadas logo cedo.",
@@ -230,7 +230,7 @@
     {
      "nome": "Animal Kingdom",
      "tipo": "Parque",
-     "horas": 8.0,
+     "horas": 8,
      "lat": 28.3553,
      "lon": -81.5901,
      "descricao": "Safári de manhã e o mundo de Avatar. Fecha mais cedo que os outros.",
@@ -242,7 +242,7 @@
     {
      "nome": "Universal Studios",
      "tipo": "Parque",
-     "horas": 9.0,
+     "horas": 9,
      "lat": 28.475,
      "lon": -81.468,
      "descricao": "Cinema, simuladores e uma das áreas do Harry Potter.",
@@ -254,7 +254,7 @@
     {
      "nome": "Islands of Adventure",
      "tipo": "Parque",
-     "horas": 9.0,
+     "horas": 9,
      "lat": 28.4711,
      "lon": -81.4716,
      "descricao": "As montanhas-russas mais fortes e o castelo de Hogwarts.",
@@ -266,7 +266,7 @@
     {
      "nome": "Epic Universe",
      "tipo": "Parque",
-     "horas": 9.0,
+     "horas": 9,
      "lat": 28.4735,
      "lon": -81.448,
      "descricao": "O parque mais novo da Universal, com mundos temáticos inteiros.",
@@ -278,7 +278,7 @@
     {
      "nome": "SeaWorld",
      "tipo": "Parque",
-     "horas": 8.0,
+     "horas": 8,
      "lat": 28.4114,
      "lon": -81.4617,
      "descricao": "Vida marinha e montanhas-russas de respeito.",
@@ -290,7 +290,7 @@
     {
      "nome": "Volcano Bay",
      "tipo": "Parque",
-     "horas": 7.0,
+     "horas": 7,
      "lat": 28.4622,
      "lon": -81.471,
      "descricao": "Parque aquático da Universal, para o dia de descanso ativo.",
@@ -302,7 +302,7 @@
     {
      "nome": "Disney Springs",
      "tipo": "Compras",
-     "horas": 3.0,
+     "horas": 3,
      "lat": 28.3709,
      "lon": -81.519,
      "descricao": "Lojas, restaurantes e música ao vivo. Entrada gratuita.",
@@ -314,7 +314,7 @@
     {
      "nome": "Premium Outlets Vineland",
      "tipo": "Compras",
-     "horas": 4.0,
+     "horas": 4,
      "lat": 28.3871,
      "lon": -81.493,
      "descricao": "O outlet mais procurado pelos brasileiros.",
@@ -350,7 +350,7 @@
     {
      "nome": "Kennedy Space Center",
      "tipo": "Passeio",
-     "horas": 8.0,
+     "horas": 8,
      "lat": 28.5729,
      "lon": -80.649,
      "descricao": "A base da NASA, a cerca de uma hora de carro. Vale o dia inteiro.",
@@ -387,7 +387,7 @@
     {
      "nome": "Mosteiro dos Jerónimos",
      "tipo": "História",
-     "horas": 2.0,
+     "horas": 2,
      "lat": 38.6979,
      "lon": -9.2068,
      "descricao": "Obra-prima manuelina. Compre o ingresso antes para evitar fila.",
@@ -401,7 +401,7 @@
     {
      "nome": "Pastéis de Belém",
      "tipo": "Sabor",
-     "horas": 1.0,
+     "horas": 1,
      "lat": 38.6975,
      "lon": -9.2032,
      "descricao": "A casa original do pastel de nata, quentinho e com canela.",
@@ -413,7 +413,7 @@
     {
      "nome": "Castelo de São Jorge",
      "tipo": "História",
-     "horas": 2.0,
+     "horas": 2,
      "lat": 38.7139,
      "lon": -9.1335,
      "descricao": "Muralhas no alto da colina, com vista para a cidade toda.",
@@ -437,7 +437,7 @@
     {
      "nome": "Praça do Comércio",
      "tipo": "Bairro",
-     "horas": 1.0,
+     "horas": 1,
      "lat": 38.7075,
      "lon": -9.1364,
      "descricao": "A grande praça aberta para o rio, porta de entrada da Baixa.",
@@ -449,7 +449,7 @@
     {
      "nome": "Elevador de Santa Justa",
      "tipo": "Vista",
-     "horas": 1.0,
+     "horas": 1,
      "lat": 38.7121,
      "lon": -9.1394,
      "descricao": "Elevador de ferro de 1902 que liga a Baixa ao Carmo.",
@@ -485,7 +485,7 @@
     {
      "nome": "LX Factory",
      "tipo": "Bairro",
-     "horas": 2.0,
+     "horas": 2,
      "lat": 38.7034,
      "lon": -9.1789,
      "descricao": "Antiga fábrica com lojas, arte e restaurantes debaixo da ponte.",
@@ -497,7 +497,7 @@
     {
      "nome": "Miradouro da Senhora do Monte",
      "tipo": "Vista",
-     "horas": 1.0,
+     "horas": 1,
      "lat": 38.719,
      "lon": -9.133,
      "descricao": "O mirante mais alto, ótimo no fim da tarde.",
@@ -509,7 +509,7 @@
     {
      "nome": "Oceanário de Lisboa",
      "tipo": "Família",
-     "horas": 3.0,
+     "horas": 3,
      "lat": 38.7633,
      "lon": -9.0937,
      "descricao": "Um dos melhores aquários da Europa, no Parque das Nações.",
@@ -521,7 +521,7 @@
     {
      "nome": "Sintra e Palácio da Pena",
      "tipo": "Bate e volta",
-     "horas": 8.0,
+     "horas": 8,
      "lat": 38.7876,
      "lon": -9.3906,
      "descricao": "Palácios coloridos na serra, a 40 minutos de trem. Dia inteiro.",
@@ -533,7 +533,7 @@
     {
      "nome": "Cascais",
      "tipo": "Bate e volta",
-     "horas": 5.0,
+     "horas": 5,
      "lat": 38.697,
      "lon": -9.4215,
      "descricao": "Vila de praia elegante, com trem beirando o mar.",
@@ -569,7 +569,7 @@
     {
      "nome": "Igreja Matriz São Pedro",
      "tipo": "História",
-     "horas": 1.0,
+     "horas": 1,
      "lat": -29.3777,
      "lon": -50.8745,
      "descricao": "A igreja de pedra no coração da cidade. À noite, iluminada, rende uma das fotos mais bonitas.",
@@ -605,7 +605,7 @@
     {
      "nome": "Mini Mundo",
      "tipo": "Família",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -29.3855,
      "lon": -50.8687,
      "descricao": "Uma cidade inteira em miniatura, ao ar livre. Abre todos os dias; vá na abertura para ver sem fila.",
@@ -653,7 +653,7 @@
     {
      "nome": "Snowland",
      "tipo": "Parque",
-     "horas": 7.0,
+     "horas": 7,
      "lat": -29.347,
      "lon": -50.923,
      "descricao": "Parque de neve coberto, com esqui, patinação e trenó. Pede o dia quase todo; confira o horário no site antes de ir.",
@@ -665,7 +665,7 @@
     {
      "nome": "Catedral de Pedra",
      "tipo": "História",
-     "horas": 1.0,
+     "horas": 1,
      "lat": -29.3638,
      "lon": -50.8127,
      "descricao": "O cartão-postal de Canela, com torre de 65 metros. À noite tem iluminação especial.",
@@ -677,7 +677,7 @@
     {
      "nome": "Parque do Caracol",
      "tipo": "Natureza",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -29.3115,
      "lon": -50.854,
      "descricao": "A cascata de 131 metros vista do mirante. Abre todos os dias, mas fecha em alguns dias de manutenção: confira o site antes.",
@@ -689,7 +689,7 @@
     {
      "nome": "Mundo a Vapor e Roda Canela",
      "tipo": "Família",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -29.366,
      "lon": -50.83,
      "descricao": "O parque da locomotiva na fachada reabriu em 2026 com salas novas e roda-gigante. A visita é em grupos; confira dias e horários no site.",
@@ -701,7 +701,7 @@
     {
      "nome": "Alpen Park",
      "tipo": "Parque",
-     "horas": 4.0,
+     "horas": 4,
      "lat": -29.326,
      "lon": -50.825,
      "descricao": "Parque de aventura com trenó na montanha, tirolesa e montanha-russa. Bom para meio dia com crianças maiores.",
@@ -713,7 +713,7 @@
     {
      "nome": "Vale dos Vinhedos",
      "tipo": "Bate e volta",
-     "horas": 9.0,
+     "horas": 9,
      "lat": -29.17,
      "lon": -51.56,
      "descricao": "Vinícolas, almoço colonial e paisagem de parreirais em Bento Gonçalves, a cerca de duas horas de estrada. Dia inteiro.",
@@ -736,9 +736,9 @@
     {
      "nome": "Piscinas naturais de Porto de Galinhas",
      "tipo": "Praia",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -8.5075,
-     "lon": -35.0,
+     "lon": -35,
      "descricao": "O passeio de jangada até os peixinhos, na frente da vila. Depende da maré baixa: confira a tábua de marés antes de marcar o dia.",
      "fecha": [],
      "gps": "Piscinas Naturais de Porto de Galinhas",
@@ -748,7 +748,7 @@
     {
      "nome": "Vila de Porto de Galinhas",
      "tipo": "Bairro",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -8.506,
      "lon": -35.004,
      "descricao": "Ruas de pedestre com lojinhas, restaurantes e as galinhas coloridas. Melhor no fim da tarde e à noite.",
@@ -760,7 +760,7 @@
     {
      "nome": "Projeto Hippocampus",
      "tipo": "Família",
-     "horas": 1.0,
+     "horas": 1,
      "lat": -8.5055,
      "lon": -35.0035,
      "descricao": "Centro de conservação do cavalo-marinho, pertinho da vila. Visita curta que as crianças adoram.",
@@ -772,7 +772,7 @@
     {
      "nome": "Praia de Muro Alto",
      "tipo": "Praia",
-     "horas": 4.0,
+     "horas": 4,
      "lat": -8.43,
      "lon": -34.978,
      "descricao": "Uma piscina de mar calmo protegida por recifes, boa para crianças e para caiaque. Mais bonita na maré baixa.",
@@ -784,7 +784,7 @@
     {
      "nome": "Praia do Cupe",
      "tipo": "Praia",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -8.47,
      "lon": -34.988,
      "descricao": "Faixa larga de areia e mar mais aberto, com trechos tranquilos entre a vila e Muro Alto.",
@@ -796,7 +796,7 @@
     {
      "nome": "Pontal de Maracaípe",
      "tipo": "Natureza",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -8.538,
      "lon": -35.008,
      "descricao": "Onde o rio encontra o mar. Passeio de jangada no mangue e um dos melhores pores do sol da região.",
@@ -808,7 +808,7 @@
     {
      "nome": "Praia dos Carneiros",
      "tipo": "Bate e volta",
-     "horas": 8.0,
+     "horas": 8,
      "lat": -8.705,
      "lon": -35.079,
      "descricao": "A praia da igrejinha na areia, em Tamandaré, a cerca de uma hora. Dia inteiro; na maré baixa aparecem as piscinas e os bancos de areia.",
@@ -820,7 +820,7 @@
     {
      "nome": "Praia de Calhetas",
      "tipo": "Praia",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -8.344,
      "lon": -34.945,
      "descricao": "Enseada pequena entre pedras, no Cabo de Santo Agostinho, no caminho para o Recife. Chegue cedo, enche rápido.",
@@ -858,7 +858,7 @@
     {
      "nome": "Instituto Ricardo Brennand",
      "tipo": "Cultura",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -8.066,
      "lon": -34.964,
      "descricao": "Castelo com armaduras, pinturas e jardins. Abre de terça a domingo, só à tarde, das 13h às 17h.",
@@ -872,7 +872,7 @@
     {
      "nome": "Oficina Francisco Brennand",
      "tipo": "Cultura",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -8.053,
      "lon": -34.97,
      "descricao": "As esculturas de cerâmica do artista, numa antiga fábrica cercada de mata. Fecha às segundas; combine com o Instituto no mesmo dia.",
@@ -898,7 +898,7 @@
     {
      "nome": "Praia de Boa Viagem",
      "tipo": "Praia",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -8.13,
      "lon": -34.9,
      "descricao": "A orla mais famosa do Recife, boa para caminhar e tomar água de coco. Respeite as placas: banho só nos trechos protegidos pelos recifes.",
@@ -921,7 +921,7 @@
     {
      "nome": "Praia de Pajuçara e piscinas naturais",
      "tipo": "Praia",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -9.67,
      "lon": -35.713,
      "descricao": "O passeio de jangada até as piscinas, a dois quilômetros da areia. Depende da maré baixa: confira a tábua de marés antes de marcar o dia.",
@@ -933,7 +933,7 @@
     {
      "nome": "Praia de Ponta Verde",
      "tipo": "Praia",
-     "horas": 3.0,
+     "horas": 3,
      "lat": -9.663,
      "lon": -35.696,
      "descricao": "A praia mais querida da cidade, com mar calmo, coqueiros e o farol. Boa para o primeiro dia.",
@@ -945,7 +945,7 @@
     {
      "nome": "Praia de Jatiúca",
      "tipo": "Praia",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -9.65,
      "lon": -35.699,
      "descricao": "Mar um pouco mais agitado e calçadão para caminhar e pedalar. Boa no fim da tarde.",
@@ -969,7 +969,7 @@
     {
      "nome": "Pontal da Barra",
      "tipo": "Compras",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -9.7,
      "lon": -35.78,
      "descricao": "O bairro das rendeiras do filé, à beira da lagoa. De lá saem os passeios de barco pelas ilhas, com pôr do sol.",
@@ -981,7 +981,7 @@
     {
      "nome": "Praia de Ipioca",
      "tipo": "Praia",
-     "horas": 5.0,
+     "horas": 5,
      "lat": -9.523,
      "lon": -35.605,
      "descricao": "Praia tranquila ao norte, com coqueiral e clubes de praia. Mais vazia que as da cidade.",
@@ -993,7 +993,7 @@
     {
      "nome": "Piscinas naturais de Paripueira",
      "tipo": "Praia",
-     "horas": 4.0,
+     "horas": 4,
      "lat": -9.465,
      "lon": -35.552,
      "descricao": "Piscinas mais vazias que as de Pajuçara, a quarenta minutos da cidade. Depende da maré baixa: confira a tábua de marés antes de marcar o dia.",
@@ -1005,7 +1005,7 @@
     {
      "nome": "Praia do Francês",
      "tipo": "Praia",
-     "horas": 5.0,
+     "horas": 5,
      "lat": -9.77,
      "lon": -35.84,
      "descricao": "Metade mar calmo protegido por recifes, metade onda para surfe. Estrutura completa de barracas.",
@@ -1017,7 +1017,7 @@
     {
      "nome": "Marechal Deodoro",
      "tipo": "História",
-     "horas": 2.0,
+     "horas": 2,
      "lat": -9.71,
      "lon": -35.895,
      "descricao": "A primeira capital de Alagoas, com igrejas e conventos do período colonial. Combina com a Praia do Francês no mesmo dia.",
@@ -1029,7 +1029,7 @@
     {
      "nome": "Praia do Gunga",
      "tipo": "Praia",
-     "horas": 7.0,
+     "horas": 7,
      "lat": -9.856,
      "lon": -35.902,
      "descricao": "O coqueiral a perder de vista e as falésias coloridas, com passeio de bugue. Dia inteiro.",
@@ -1041,7 +1041,7 @@
     {
      "nome": "Dunas de Marapé",
      "tipo": "Bate e volta",
-     "horas": 8.0,
+     "horas": 8,
      "lat": -10.01,
      "lon": -36.018,
      "descricao": "Travessia de barco pelo rio até a praia entre dunas, com almoço incluído na maioria dos passeios. Dia inteiro.",
@@ -1053,7 +1053,7 @@
     {
      "nome": "Maragogi",
      "tipo": "Bate e volta",
-     "horas": 10.0,
+     "horas": 10,
      "lat": -9.012,
      "lon": -35.222,
      "descricao": "As Galés, as piscinas naturais mais famosas do litoral, a duas horas e meia. Só vale em dia de maré baixa: confira a tábua antes de marcar.",
@@ -1065,7 +1065,7 @@
     {
      "nome": "São Miguel dos Milagres",
      "tipo": "Bate e volta",
-     "horas": 9.0,
+     "horas": 9,
      "lat": -9.266,
      "lon": -35.373,
      "descricao": "A Rota Ecológica, com praias quase desertas e piscinas naturais. Mais bonito na maré baixa.",
@@ -1077,7 +1077,7 @@
     {
      "nome": "Foz do Rio São Francisco",
      "tipo": "Bate e volta",
-     "horas": 10.0,
+     "horas": 10,
      "lat": -10.406,
      "lon": -36.434,
      "descricao": "Passeio de barco saindo de Piaçabuçu até o encontro do Velho Chico com o mar, entre dunas. Dia inteiro, com parada em Penedo.",
@@ -1088,6 +1088,1771 @@
     }
    ],
    "destaque": true
+  },
+  {
+   "id": "salvador",
+   "nome": "Salvador",
+   "sub": "Brasil · Pelourinho, axé e praias da Bahia",
+   "pais": "Brasil",
+   "sigla": "BA",
+   "cor": "#C2410C",
+   "destaque": true,
+   "lugares": [
+    {
+     "nome": "Pelourinho",
+     "tipo": "História",
+     "horas": 3,
+     "lat": -12.97399,
+     "lon": -38.51038,
+     "descricao": "O centro histórico colorido, tombado pela Unesco. Ladeiras, casarões e música a qualquer hora.",
+     "fecha": [],
+     "gps": "Pelourinho, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg/960px-Centro_Hist%C3%B3rico_Salvador_Vista_A%C3%A9rea_2021-0933.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Paul R. Burley · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Elevador Lacerda",
+     "tipo": "Vista",
+     "horas": 0.5,
+     "lat": -12.97417,
+     "lon": -38.51331,
+     "descricao": "Liga a Cidade Baixa à Cidade Alta em segundos, com vista para a Baía de Todos os Santos.",
+     "fecha": [],
+     "gps": "Elevador Lacerda, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Elevador_Lacerda_7610.jpg/960px-Elevador_Lacerda_7610.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Paul R. Burley · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Mercado Modelo",
+     "tipo": "Compras",
+     "horas": 1.5,
+     "lat": -12.97295,
+     "lon": -38.51401,
+     "descricao": "Artesanato baiano, fitinhas do Bonfim e lembranças, ao pé do Elevador Lacerda.",
+     "fecha": [],
+     "gps": "Mercado Modelo, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mercado_Modelo_Salvador_2019-0416.jpg/960px-Mercado_Modelo_Salvador_2019-0416.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Paul R. Burley · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Igreja do Bonfim",
+     "tipo": "Cultura",
+     "horas": 1,
+     "lat": -12.92361,
+     "lon": -38.50762,
+     "descricao": "A igreja mais famosa da Bahia. Amarre a fitinha na grade e faça três pedidos.",
+     "fecha": [],
+     "gps": "Igreja do Bonfim, Salvador",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/7/73/Igreja_do_Bonfim%2C_salvador%2C2019.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "Matheus2000fg · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Farol da Barra",
+     "tipo": "Vista",
+     "horas": 2,
+     "lat": -13.01033,
+     "lon": -38.53292,
+     "descricao": "O pôr do sol mais disputado de Salvador, com o forte e o museu náutico.",
+     "fecha": [],
+     "gps": "Farol da Barra, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Farol_da_barra.jpg/960px-Farol_da_barra.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Valdiney Pimenta · CC BY 3.0"
+    },
+    {
+     "nome": "Praia do Porto da Barra",
+     "tipo": "Praia",
+     "horas": 3,
+     "lat": -13.00327,
+     "lon": -38.5333,
+     "descricao": "Água calma e clara dentro da baía. Ótima para nadar e para famílias.",
+     "fecha": [],
+     "gps": "Praia do Porto da Barra, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Praia_Farol_da_Barra_Salvador_2017-12322.jpg/960px-Praia_Farol_da_Barra_Salvador_2017-12322.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Paul R. Burley · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Igreja de São Francisco",
+     "tipo": "História",
+     "horas": 1,
+     "lat": -12.97475,
+     "lon": -38.50891,
+     "descricao": "Interior coberto de ouro, uma das igrejas barrocas mais ricas do Brasil.",
+     "fecha": [],
+     "gps": "Igreja de São Francisco, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Igreja_de_S%C3%A3o_Francisco_Salvador_2019-6875.jpg/960px-Igreja_de_S%C3%A3o_Francisco_Salvador_2019-6875.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Wellington Da Costa Gomez · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Rio Vermelho",
+     "tipo": "Bairro",
+     "horas": 2,
+     "lat": -13.01006,
+     "lon": -38.48996,
+     "descricao": "Bairro boêmio do acarajé, dos bares e da festa de Iemanjá.",
+     "fecha": [],
+     "gps": "Rio Vermelho, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Salvador_city_view.jpg/960px-Salvador_city_view.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "IKAROW · CC BY 2.0"
+    },
+    {
+     "nome": "Praia do Forte",
+     "tipo": "Bate e volta",
+     "horas": 7,
+     "lat": -12.5775,
+     "lon": -38.00532,
+     "descricao": "Vila charmosa a uma hora de Salvador, com o projeto Tamar e piscinas naturais.",
+     "fecha": [],
+     "gps": "Praia do Forte, Salvador",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Praia_do_Forte-BA.jpg/960px-Praia_do_Forte-BA.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Glauco Umbelino from Moro em Belo Horizont… · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "fortaleza",
+   "nome": "Fortaleza",
+   "sub": "Brasil · praias, dunas e jangadas",
+   "pais": "Brasil",
+   "sigla": "CE",
+   "cor": "#B45309",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Praia do Futuro",
+     "tipo": "Praia",
+     "horas": 4,
+     "lat": -3.7275,
+     "lon": -38.5275,
+     "descricao": "As grandes barracas de praia da cidade, com piscina, caranguejo e mar aberto.",
+     "fecha": [],
+     "gps": "Praia do Futuro, Fortaleza",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Fortaleza%2C_Brazil_%284%29_%28cropped%29.jpg/960px-Fortaleza%2C_Brazil_%284%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "ME/Portal da Copa · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Beira-Mar e Feirinha",
+     "tipo": "Passeio",
+     "horas": 2,
+     "lat": -3.72571,
+     "lon": -38.49683,
+     "descricao": "Calçadão à beira-mar com a feirinha de artesanato no fim da tarde.",
+     "fecha": [],
+     "gps": "Beira-Mar e Feirinha, Fortaleza",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Avenida_Beira_Mar_%28Fortaleza%29_17.jpg/960px-Avenida_Beira_Mar_%28Fortaleza%29_17.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Joelkaula · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Mercado Central",
+     "tipo": "Compras",
+     "horas": 2,
+     "lat": -3.72343,
+     "lon": -38.52395,
+     "descricao": "Quatro andares de redes, rendas, castanha e cachaça. Bom para lembranças.",
+     "fecha": [],
+     "gps": "Mercado Central, Fortaleza",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Mercado_Central_de_Fortaleza_2025.jpg/960px-Mercado_Central_de_Fortaleza_2025.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "W26 · CC BY 4.0"
+    },
+    {
+     "nome": "Centro Dragão do Mar",
+     "tipo": "Cultura",
+     "horas": 2,
+     "lat": -3.72167,
+     "lon": -38.52017,
+     "descricao": "Museus, planetário e bares no bairro histórico da Praia de Iracema.",
+     "fecha": [],
+     "gps": "Centro Dragão do Mar, Fortaleza",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Centro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_%284%29.jpg/960px-Centro_Drag%C3%A3o_do_Mar_de_Arte_e_Cultura_%284%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Governo Federal Brasileiro · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Ponte dos Ingleses",
+     "tipo": "Vista",
+     "horas": 1,
+     "lat": -3.71833,
+     "lon": -38.51694,
+     "descricao": "Antigo píer na Praia de Iracema, ponto clássico para ver o pôr do sol.",
+     "fecha": [],
+     "gps": "Ponte dos Ingleses, Fortaleza",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ponte_dos_Ingleses_%282%29.jpg/960px-Ponte_dos_Ingleses_%282%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Governo Federal Brasileiro · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Beach Park",
+     "tipo": "Família",
+     "horas": 7,
+     "lat": -3.84442,
+     "lon": -38.39068,
+     "descricao": "Um dos maiores parques aquáticos do país, em Aquiraz, a meia hora da cidade.",
+     "fecha": [],
+     "gps": "Beach Park, Fortaleza",
+     "foto": "https://upload.wikimedia.org/wikipedia/pt/2/2e/Logotipo_do_Beach_Park.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "Wikimedia Commons"
+    },
+    {
+     "nome": "Cumbuco",
+     "tipo": "Bate e volta",
+     "horas": 6,
+     "lat": -3.62778,
+     "lon": -38.72778,
+     "descricao": "Dunas, buggy, lagoas e o paraíso do kitesurfe, a 40 minutos de Fortaleza.",
+     "fecha": [],
+     "gps": "Cumbuco, Fortaleza",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Cumbuco_Beach_House.jpg/960px-Cumbuco_Beach_House.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Joelkaula · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Canoa Quebrada",
+     "tipo": "Bate e volta",
+     "horas": 9,
+     "lat": -4.52833,
+     "lon": -37.69278,
+     "descricao": "Falésias avermelhadas e a famosa Broadway, a cerca de três horas de estrada.",
+     "fecha": [],
+     "gps": "Canoa Quebrada, Fortaleza",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/2/29/Canoa_Quebrada%2C_Cear%C3%A1%2C_Brazil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "Flaviohmg · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Catedral de Fortaleza",
+     "tipo": "História",
+     "horas": 0.5,
+     "lat": -3.73278,
+     "lon": -38.52694,
+     "descricao": "Catedral em estilo gótico, ao lado do Mercado Central.",
+     "fecha": [],
+     "gps": "Catedral de Fortaleza, Fortaleza",
+     "foto": null,
+     "credito": ""
+    }
+   ]
+  },
+  {
+   "id": "natal",
+   "nome": "Natal",
+   "sub": "Brasil · dunas, buggy e piscinas naturais",
+   "pais": "Brasil",
+   "sigla": "RN",
+   "cor": "#D97706",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Forte dos Reis Magos",
+     "tipo": "História",
+     "horas": 1.5,
+     "lat": -5.75635,
+     "lon": -35.19487,
+     "descricao": "Fortaleza de 1598 em forma de estrela, na entrada do Rio Potengi.",
+     "fecha": [],
+     "gps": "Forte dos Reis Magos, Natal",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ney_Douglas_Forte_dos_Reis_Magos_Natal_RN_%2840970470971%29.jpg/960px-Ney_Douglas_Forte_dos_Reis_Magos_Natal_RN_%2840970470971%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "MTur Destinos · Public domain"
+    },
+    {
+     "nome": "Ponta Negra e Morro do Careca",
+     "tipo": "Praia",
+     "horas": 3,
+     "lat": -5.88395,
+     "lon": -35.16423,
+     "descricao": "A praia mais famosa de Natal, com o morro de areia como cartão-postal.",
+     "fecha": [],
+     "gps": "Ponta Negra e Morro do Careca, Natal",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Morro_do_Careca2.jpg/960px-Morro_do_Careca2.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Luiz Antonio Mendes · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Dunas de Genipabu",
+     "tipo": "Bate e volta",
+     "horas": 5,
+     "lat": -5.70583,
+     "lon": -35.30694,
+     "descricao": "Passeio de buggy com ou sem emoção, lagoas e dromedários.",
+     "fecha": [],
+     "gps": "Dunas de Genipabu, Natal",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/3/34/Genipabu-Natal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "No machine-readable author provided. Gegio… · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Cajueiro de Pirangi",
+     "tipo": "Natureza",
+     "horas": 1,
+     "lat": -5.97861,
+     "lon": -35.12341,
+     "descricao": "O maior cajueiro do mundo, ocupando um quarteirão inteiro.",
+     "fecha": [],
+     "gps": "Cajueiro de Pirangi, Natal",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Vista_do_mirante_do_cajueiro_de_Pirangi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "Marina Almeida · CC BY 2.0"
+    },
+    {
+     "nome": "Parque das Dunas",
+     "tipo": "Natureza",
+     "horas": 2,
+     "lat": -5.8274,
+     "lon": -35.18837,
+     "descricao": "Trilhas pela mata atlântica sobre as dunas, dentro da cidade.",
+     "fecha": [],
+     "gps": "Parque das Dunas, Natal",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Paisagem_RN.JPG/960px-Paisagem_RN.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Andrepimentasc · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Ponte Newton Navarro",
+     "tipo": "Vista",
+     "horas": 0.5,
+     "lat": -5.75635,
+     "lon": -35.20238,
+     "descricao": "A ponte estaiada que virou símbolo da cidade, linda ao entardecer.",
+     "fecha": [],
+     "gps": "Ponte Newton Navarro, Natal",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Natal%2C_capital_do_Rio_Grande_do_Norte%2C_Brasil.jpg/960px-Natal%2C_capital_do_Rio_Grande_do_Norte%2C_Brasil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Ney Douglas/MTur Destinos · Attribution"
+    },
+    {
+     "nome": "Maracajaú",
+     "tipo": "Bate e volta",
+     "horas": 7,
+     "lat": -5.41057,
+     "lon": -35.31137,
+     "descricao": "Piscinas naturais em alto-mar, ótimas para mergulho de máscara.",
+     "fecha": [],
+     "gps": "Maracajaú, Natal",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Maracajau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "Raul Vieira Neto · Public domain"
+    },
+    {
+     "nome": "Praia da Pipa",
+     "tipo": "Bate e volta",
+     "horas": 9,
+     "lat": -6.22758,
+     "lon": -35.04765,
+     "descricao": "Falésias, golfinhos na Baía dos Golfinhos e uma vila animada.",
+     "fecha": [],
+     "gps": "Praia da Pipa, Natal",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/PipaBeachView.JPG/960px-PipaBeachView.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Bjørn Christian Tørrissen · CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": "florianopolis",
+   "nome": "Florianópolis",
+   "sub": "Brasil · ilha de 40 praias",
+   "pais": "Brasil",
+   "sigla": "SC",
+   "cor": "#0369A1",
+   "destaque": true,
+   "lugares": [
+    {
+     "nome": "Ponte Hercílio Luz",
+     "tipo": "Vista",
+     "horas": 1,
+     "lat": -27.5935,
+     "lon": -48.5649,
+     "descricao": "O cartão-postal da ilha, iluminada à noite. Dá para atravessar a pé.",
+     "fecha": [],
+     "gps": "Ponte Hercílio Luz, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ponte_Hercilio_Luz_-_Florianopolis_-_Santa_Catarina.jpg/960px-Ponte_Hercilio_Luz_-_Florianopolis_-_Santa_Catarina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Beto Quissak · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Mercado Público",
+     "tipo": "Sabor",
+     "horas": 1.5,
+     "lat": -27.59739,
+     "lon": -48.55264,
+     "descricao": "Casarão de 1898 com boxes de frutos do mar, pastel e chope.",
+     "fecha": [],
+     "gps": "Mercado Público, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mercado_P%C3%BAblico_de_Florian%C3%B3polis_%283886761127%29.jpg/960px-Mercado_P%C3%BAblico_de_Florian%C3%B3polis_%283886761127%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Rodrigo Soldon from Rio de Janeiro, Brazil · CC BY 2.0"
+    },
+    {
+     "nome": "Praia de Jurerê Internacional",
+     "tipo": "Praia",
+     "horas": 4,
+     "lat": -27.436,
+     "lon": -48.5,
+     "descricao": "Mar calmo, beach clubs e casas de alto padrão no norte da ilha.",
+     "fecha": [],
+     "gps": "Praia de Jurerê Internacional, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Praia_de_Jurer%C3%AA_Internacional.JPG/960px-Praia_de_Jurer%C3%AA_Internacional.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Rafael Bernardino Mattei · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Lagoa da Conceição",
+     "tipo": "Bairro",
+     "horas": 3,
+     "lat": -27.55,
+     "lon": -48.45,
+     "descricao": "Bares, restaurantes e esportes na lagoa, entre dunas e morros.",
+     "fecha": [],
+     "gps": "Lagoa da Conceição, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Vista_da_Lagoa_da_Concei%C3%A7%C3%A3o_-_panoramio.jpg/960px-Vista_da_Lagoa_da_Concei%C3%A7%C3%A3o_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Cleison Cipriani · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Dunas da Joaquina",
+     "tipo": "Natureza",
+     "horas": 2,
+     "lat": -27.63428,
+     "lon": -48.45435,
+     "descricao": "Sandboard nas dunas e uma das praias mais famosas do surfe.",
+     "fecha": [],
+     "gps": "Dunas da Joaquina, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Parque_Natural_Municipal_das_Dunas_da_Lagoa_da_Concei%C3%A7%C3%A3o_-_Panon%C3%A2mica_1.jpg/960px-Parque_Natural_Municipal_das_Dunas_da_Lagoa_da_Concei%C3%A7%C3%A3o_-_Panon%C3%A2mica_1.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "André Ganzarolli Martins · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Santo Antônio de Lisboa",
+     "tipo": "Sabor",
+     "horas": 2.5,
+     "lat": -27.507,
+     "lon": -48.5196,
+     "descricao": "Vila açoriana com ostras frescas e o pôr do sol na baía.",
+     "fecha": [],
+     "gps": "Santo Antônio de Lisboa, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Francisco_de_Zurbar%C3%A1n_-_Sto_Antonio_de_Padua.jpg/960px-Francisco_de_Zurbar%C3%A1n_-_Sto_Antonio_de_Padua.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Francisco de Zurbarán · Public domain"
+    },
+    {
+     "nome": "Ribeirão da Ilha",
+     "tipo": "Bairro",
+     "horas": 3,
+     "lat": -27.69934,
+     "lon": -48.53219,
+     "descricao": "O bairro mais antigo da ilha, com casario colonial e fazendas de ostras.",
+     "fecha": [],
+     "gps": "Ribeirão da Ilha, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Igreja_Nossa_Senhora_da_Lapa_em_2020.jpg/960px-Igreja_Nossa_Senhora_da_Lapa_em_2020.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Lucas Espindola Braga · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Praia do Campeche",
+     "tipo": "Praia",
+     "horas": 3,
+     "lat": -27.68306,
+     "lon": -48.4917,
+     "descricao": "Mar verde de frente para a Ilha do Campeche, com barcos para a travessia.",
+     "fecha": [],
+     "gps": "Praia do Campeche, Florianópolis",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Florianopolis_Campeche_Ilha.JPG/960px-Florianopolis_Campeche_Ilha.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Lionel Baur · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Praia da Daniela",
+     "tipo": "Praia",
+     "horas": 3,
+     "lat": -27.44887,
+     "lon": -48.53838,
+     "descricao": "Água morna e rasa, uma das preferidas das famílias com crianças.",
+     "fecha": [],
+     "gps": "Praia da Daniela, Florianópolis",
+     "foto": null,
+     "credito": ""
+    }
+   ]
+  },
+  {
+   "id": "foz-do-iguacu",
+   "nome": "Foz do Iguaçu",
+   "sub": "Brasil · cataratas e tríplice fronteira",
+   "pais": "Brasil",
+   "sigla": "PR",
+   "cor": "#15803D",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Cataratas do Iguaçu, lado brasileiro",
+     "tipo": "Natureza",
+     "horas": 4,
+     "lat": -25.68667,
+     "lon": -54.44472,
+     "descricao": "A trilha leva à Garganta do Diabo, com a vista panorâmica das quedas.",
+     "fecha": [],
+     "gps": "Cataratas do Iguaçu, lado brasileiro, Foz do Iguaçu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg/960px-Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Parque das Aves",
+     "tipo": "Família",
+     "horas": 2.5,
+     "lat": -25.54694,
+     "lon": -54.58639,
+     "descricao": "Viveiros onde você entra no meio de araras e tucanos, ao lado das cataratas.",
+     "fecha": [],
+     "gps": "Parque das Aves, Foz do Iguaçu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Parque_das_Aves%2C_Foz_do_Iguacu%2C_Brazil-12Feb2011.jpg/960px-Parque_das_Aves%2C_Foz_do_Iguacu%2C_Brazil-12Feb2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Jorge Andrade from Rio de Janeiro, Brazil · CC BY 2.0"
+    },
+    {
+     "nome": "Usina de Itaipu",
+     "tipo": "Passeio",
+     "horas": 2.5,
+     "lat": -25.54694,
+     "lon": -54.58639,
+     "descricao": "Visita panorâmica a uma das maiores hidrelétricas do mundo.",
+     "fecha": [],
+     "gps": "Usina de Itaipu, Foz do Iguaçu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Itaipu_geral.jpg/960px-Itaipu_geral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Jonas de Carvalho · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Macuco Safari",
+     "tipo": "Natureza",
+     "horas": 2,
+     "lat": -25.68333,
+     "lon": -54.43333,
+     "descricao": "Barco que leva você para baixo das quedas. Prepare-se para sair molhado.",
+     "fecha": [],
+     "gps": "Macuco Safari, Foz do Iguaçu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Iguazu_Cataratas2.jpg/960px-Iguazu_Cataratas2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Enaldo Valadares · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Cataratas, lado argentino",
+     "tipo": "Bate e volta",
+     "horas": 7,
+     "lat": -25.61667,
+     "lon": -54.33333,
+     "descricao": "Passarelas por cima das quedas. Leve passaporte ou identidade.",
+     "fecha": [],
+     "gps": "Cataratas, lado argentino, Foz do Iguaçu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Parque_Nacional_Iguaz%C3%BA.jpg/960px-Parque_Nacional_Iguaz%C3%BA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": " · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Marco das Américas",
+     "tipo": "Vista",
+     "horas": 1,
+     "lat": -25.54694,
+     "lon": -54.58639,
+     "descricao": "Mirante no encontro dos rios Iguaçu e Paraná.",
+     "fecha": [],
+     "gps": "Marco das Américas, Foz do Iguaçu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cuenca_Paran%C3%A1.png/960px-Cuenca_Paran%C3%A1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Chocofrito · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Marco das Três Fronteiras",
+     "tipo": "Vista",
+     "horas": 1.5,
+     "lat": -25.5925,
+     "lon": -54.59306,
+     "descricao": "Onde se encontram Brasil, Argentina e Paraguai, com show ao entardecer.",
+     "fecha": [],
+     "gps": "Marco das Três Fronteiras, Foz do Iguaçu",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Templo Budista Chen Tien",
+     "tipo": "Cultura",
+     "horas": 1,
+     "lat": -25.54694,
+     "lon": -54.58639,
+     "descricao": "Templo com mais de cem estátuas e vista para o Paraguai.",
+     "fecha": [],
+     "gps": "Templo Budista Chen Tien, Foz do Iguaçu",
+     "foto": null,
+     "credito": ""
+    }
+   ]
+  },
+  {
+   "id": "bonito",
+   "nome": "Bonito",
+   "sub": "Brasil · rios cristalinos e grutas",
+   "pais": "Brasil",
+   "sigla": "MS",
+   "cor": "#0E7490",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Gruta do Lago Azul",
+     "tipo": "Natureza",
+     "horas": 2.5,
+     "lat": -21.14471,
+     "lon": -56.59151,
+     "descricao": "Caverna com um lago azul intenso. Passeio com guia e horário marcado.",
+     "fecha": [],
+     "gps": "Gruta do Lago Azul, Bonito",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Gruta_do_Lago_Azul_em_Bonito.jpg/960px-Gruta_do_Lago_Azul_em_Bonito.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Marcel Favery · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Buraco das Araras",
+     "tipo": "Natureza",
+     "horas": 2,
+     "lat": -21.49186,
+     "lon": -56.40308,
+     "descricao": "Uma dolina gigante onde vivem dezenas de araras-vermelhas.",
+     "fecha": [],
+     "gps": "Buraco das Araras, Bonito",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Buraco_das_Araras_Jardim_MS_Brazil.jpg/960px-Buraco_das_Araras_Jardim_MS_Brazil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Livlandfahrer · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Praça da Liberdade",
+     "tipo": "Bairro",
+     "horas": 1.5,
+     "lat": -21.12667,
+     "lon": -56.48361,
+     "descricao": "Centrinho de Bonito com restaurantes de peixe e sorveterias.",
+     "fecha": [],
+     "gps": "Praça da Liberdade, Bonito",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Abismo_Anhumas%2C_Bonito%2C_MS.JPG/960px-Abismo_Anhumas%2C_Bonito%2C_MS.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Caio Vilela · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Rio da Prata",
+     "tipo": "Natureza",
+     "horas": 4,
+     "lat": -21.46124,
+     "lon": -56.43899,
+     "descricao": "Flutuação em água transparente, no meio de cardumes. Reserve antes.",
+     "fecha": [],
+     "gps": "Rio da Prata, Bonito",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Balneário Municipal",
+     "tipo": "Natureza",
+     "horas": 3,
+     "lat": -21.16194,
+     "lon": -56.43194,
+     "descricao": "Rio cristalino com peixes, ótimo e barato para passar o dia.",
+     "fecha": [],
+     "gps": "Balneário Municipal, Bonito",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Abismo Anhumas",
+     "tipo": "Natureza",
+     "horas": 4,
+     "lat": -21.15311,
+     "lon": -56.59883,
+     "descricao": "Descida de rapel até um lago subterrâneo. Para os mais corajosos.",
+     "fecha": [],
+     "gps": "Abismo Anhumas, Bonito",
+     "foto": null,
+     "credito": ""
+    },
+    {
+     "nome": "Rio Sucuri",
+     "tipo": "Natureza",
+     "horas": 4,
+     "lat": -21.25611,
+     "lon": -56.56028,
+     "descricao": "Uma das flutuações mais bonitas, com águas quase paradas e claras.",
+     "fecha": [],
+     "gps": "Rio Sucuri, Bonito",
+     "foto": null,
+     "credito": ""
+    }
+   ]
+  },
+  {
+   "id": "sao-paulo",
+   "nome": "São Paulo",
+   "sub": "Brasil · museus, gastronomia e compras",
+   "pais": "Brasil",
+   "sigla": "SP",
+   "cor": "#7A3EA8",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Avenida Paulista",
+     "tipo": "Bairro",
+     "horas": 2,
+     "lat": -23.56139,
+     "lon": -46.65639,
+     "descricao": "O coração da cidade. Aos domingos fecha para carros e vira passeio.",
+     "fecha": [],
+     "gps": "Avenida Paulista, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg/960px-Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "ProtoplasmaKid · CC BY-SA 4.0"
+    },
+    {
+     "nome": "MASP",
+     "tipo": "Cultura",
+     "horas": 2,
+     "lat": -23.56161,
+     "lon": -46.65592,
+     "descricao": "O museu suspenso da Paulista, com o maior acervo de arte europeia do país.",
+     "fecha": [
+      1
+     ],
+     "gps": "MASP, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_05.jpg/960px-Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_05.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "ProtoplasmaKid · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Parque Ibirapuera",
+     "tipo": "Parque",
+     "horas": 3,
+     "lat": -23.58833,
+     "lon": -46.65889,
+     "descricao": "O grande parque da cidade, com lago, museus e a Oca.",
+     "fecha": [],
+     "gps": "Parque Ibirapuera, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Parque_do_ibirapuera_visto_do_c%C3%A9u.jpg/960px-Parque_do_ibirapuera_visto_do_c%C3%A9u.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Fernando Stankuns · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Mercado Municipal",
+     "tipo": "Sabor",
+     "horas": 1.5,
+     "lat": -23.5417,
+     "lon": -46.62917,
+     "descricao": "O famoso sanduíche de mortadela e o pastel de bacalhau, sob vitrais.",
+     "fecha": [],
+     "gps": "Mercado Municipal, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Webysther_20190304135214_-_Mercado_Municipal_de_S%C3%A3o_Paulo.jpg/960px-Webysther_20190304135214_-_Mercado_Municipal_de_S%C3%A3o_Paulo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Webysther · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Pinacoteca",
+     "tipo": "Cultura",
+     "horas": 2,
+     "lat": -23.53444,
+     "lon": -46.63389,
+     "descricao": "Arte brasileira em um prédio histórico ao lado do Jardim da Luz.",
+     "fecha": [],
+     "gps": "Pinacoteca, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pinacoteca_de_S%C3%A3o_Paulo%2C_Brazil.jpg/960px-Pinacoteca_de_S%C3%A3o_Paulo%2C_Brazil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Wilfredo Rodríguez (Wilfredor) · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Beco do Batman",
+     "tipo": "Bairro",
+     "horas": 1,
+     "lat": -23.55667,
+     "lon": -46.68661,
+     "descricao": "Becos cobertos de grafites na Vila Madalena.",
+     "fecha": [],
+     "gps": "Beco do Batman, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Beco_do_Batman.png/960px-Beco_do_Batman.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Agent010 · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Liberdade",
+     "tipo": "Bairro",
+     "horas": 2,
+     "lat": -23.55497,
+     "lon": -46.6355,
+     "descricao": "O bairro oriental, com feira aos fins de semana e restaurantes japoneses.",
+     "fecha": [],
+     "gps": "Liberdade, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Liberdade_of_Sao_Paulo.jpg/960px-Liberdade_of_Sao_Paulo.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Wilfredo Rodríguez (Wilfredor) · CC0"
+    },
+    {
+     "nome": "Theatro Municipal",
+     "tipo": "História",
+     "horas": 1,
+     "lat": -23.54528,
+     "lon": -46.63861,
+     "descricao": "O teatro de 1911 inspirado na Ópera de Paris, com visitas guiadas.",
+     "fecha": [],
+     "gps": "Theatro Municipal, São Paulo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg/960px-Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Wilfredo Rodríguez (Wilfredor) · CC0"
+    },
+    {
+     "nome": "Rua Oscar Freire",
+     "tipo": "Compras",
+     "horas": 2,
+     "lat": -23.56715,
+     "lon": -46.66441,
+     "descricao": "A rua das grifes e lojas de design nos Jardins.",
+     "fecha": [],
+     "gps": "Rua Oscar Freire, São Paulo",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/2/20/Oscar_Freire.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "Pēteris · CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "id": "buenos-aires",
+   "nome": "Buenos Aires",
+   "sub": "Argentina · tango, carne e cafés",
+   "pais": "Argentina",
+   "sigla": "AR",
+   "cor": "#2563EB",
+   "destaque": true,
+   "lugares": [
+    {
+     "nome": "Caminito, La Boca",
+     "tipo": "Bairro",
+     "horas": 1.5,
+     "lat": -34.63556,
+     "lon": -58.36472,
+     "descricao": "Casas coloridas, tango na rua e o estádio do Boca Juniors ao lado.",
+     "fecha": [],
+     "gps": "Caminito, La Boca, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Caminito_-_Entrada.jpg/960px-Caminito_-_Entrada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Hernán Piñera · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Plaza de Mayo e Casa Rosada",
+     "tipo": "História",
+     "horas": 1.5,
+     "lat": -34.60806,
+     "lon": -58.37028,
+     "descricao": "O centro político da Argentina, com a catedral e a Casa Rosada.",
+     "fecha": [],
+     "gps": "Plaza de Mayo e Casa Rosada, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Vista_a%C3%A9rea_de_Plaza_de_Mayo_03.jpg/960px-Vista_a%C3%A9rea_de_Plaza_de_Mayo_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "ProtoplasmaKid · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Cemitério da Recoleta",
+     "tipo": "História",
+     "horas": 1.5,
+     "lat": -34.58806,
+     "lon": -58.39306,
+     "descricao": "Mausoléus imponentes, incluindo o túmulo de Evita Perón.",
+     "fecha": [],
+     "gps": "Cemitério da Recoleta, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/La_Recoleta_Cemetery_%2841054043562%29.jpg/960px-La_Recoleta_Cemetery_%2841054043562%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Deensel · CC BY 2.0"
+    },
+    {
+     "nome": "Puerto Madero",
+     "tipo": "Passeio",
+     "horas": 2,
+     "lat": -34.61194,
+     "lon": -58.36472,
+     "descricao": "Docas restauradas com restaurantes de carne e a Ponte da Mulher.",
+     "fecha": [],
+     "gps": "Puerto Madero, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Puente_de_la_Mujer_in_2026.jpg/960px-Puente_de_la_Mujer_in_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Gonzabar77 · CC BY 4.0"
+    },
+    {
+     "nome": "Feira de San Telmo",
+     "tipo": "Compras",
+     "horas": 2.5,
+     "lat": -34.59972,
+     "lon": -58.38194,
+     "descricao": "Antiguidades e tango no bairro mais antigo. A feira é aos domingos.",
+     "fecha": [],
+     "gps": "Feira de San Telmo, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/San_Telmo_montage.jpg/960px-San_Telmo_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Bleff · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Teatro Colón",
+     "tipo": "Cultura",
+     "horas": 1.5,
+     "lat": -34.60108,
+     "lon": -58.38308,
+     "descricao": "Uma das melhores casas de ópera do mundo, com visitas guiadas.",
+     "fecha": [],
+     "gps": "Teatro Colón, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg/960px-Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires%2C_Argentina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "EEJCC · CC0"
+    },
+    {
+     "nome": "Palermo e Bosques",
+     "tipo": "Parque",
+     "horas": 3,
+     "lat": -34.5889,
+     "lon": -58.4306,
+     "descricao": "Lagos, roseiral e o Jardim Japonês, perto dos bares de Palermo Soho.",
+     "fecha": [],
+     "gps": "Palermo e Bosques, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Lago_del_rosedal_palermo_chico.jpg/960px-Lago_del_rosedal_palermo_chico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Dan DeLuca · CC BY 2.0"
+    },
+    {
+     "nome": "Livraria El Ateneo",
+     "tipo": "Cultura",
+     "horas": 1,
+     "lat": -34.59972,
+     "lon": -58.38194,
+     "descricao": "Livraria dentro de um antigo teatro, considerada das mais bonitas do mundo.",
+     "fecha": [],
+     "gps": "Livraria El Ateneo, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Yenny_Ateneo_Grand_Splendid.jpg/960px-Yenny_Ateneo_Grand_Splendid.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Roberto Fiadone · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Café Tortoni",
+     "tipo": "Sabor",
+     "horas": 1,
+     "lat": -34.60869,
+     "lon": -58.37814,
+     "descricao": "O café mais tradicional da cidade, de 1858, na Avenida de Mayo.",
+     "fecha": [],
+     "gps": "Café Tortoni, Buenos Aires",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Avenida_de_Mayo_Caf%C3%A9_Tortoni.jpg/960px-Avenida_de_Mayo_Caf%C3%A9_Tortoni.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Roberto Fiadone is the author of this work · CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "id": "santiago",
+   "nome": "Santiago",
+   "sub": "Chile · Andes, vinícolas e neve",
+   "pais": "Chile",
+   "sigla": "CL",
+   "cor": "#B91C1C",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Cerro San Cristóbal",
+     "tipo": "Vista",
+     "horas": 2.5,
+     "lat": -33.42528,
+     "lon": -70.63333,
+     "descricao": "Funicular e teleférico até a vista da cidade com a cordilheira ao fundo.",
+     "fecha": [],
+     "gps": "Cerro San Cristóbal, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/San_Crist%C3%B3bal_altura.jpg/960px-San_Crist%C3%B3bal_altura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Carlos yo · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Plaza de Armas",
+     "tipo": "História",
+     "horas": 1,
+     "lat": -33.43778,
+     "lon": -70.65028,
+     "descricao": "A praça central, com a catedral e o Museu Histórico Nacional.",
+     "fecha": [],
+     "gps": "Plaza de Armas, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Plaza_de_Armas.JPG/960px-Plaza_de_Armas.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Apincheira · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Palacio de La Moneda",
+     "tipo": "História",
+     "horas": 1,
+     "lat": -33.44303,
+     "lon": -70.65386,
+     "descricao": "Sede do governo, com troca da guarda e centro cultural no subsolo.",
+     "fecha": [],
+     "gps": "Palacio de La Moneda, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Palacio_de_La_Moneda_-_miguelreflex.jpg/960px-Palacio_de_La_Moneda_-_miguelreflex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Miguel hernandez · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Cerro Santa Lucía",
+     "tipo": "Vista",
+     "horas": 1,
+     "lat": -33.44028,
+     "lon": -70.64417,
+     "descricao": "Morro com escadarias, fontes e um castelinho no meio do centro.",
+     "fecha": [],
+     "gps": "Cerro Santa Lucía, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cerro_Santa_Luc%C3%ADa_desde_el_Cerro_San_Crist%C3%B3bal.jpg/960px-Cerro_Santa_Luc%C3%ADa_desde_el_Cerro_San_Crist%C3%B3bal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Dario Alpern · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Bairro Lastarria",
+     "tipo": "Bairro",
+     "horas": 2,
+     "lat": -33.43797,
+     "lon": -70.64102,
+     "descricao": "Cafés, livrarias e restaurantes em ruas de paralelepípedo.",
+     "fecha": [],
+     "gps": "Bairro Lastarria, Santiago",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Barrio_Lastarria_Bellas_Artes.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "OpenStreetMap contributors · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Sky Costanera",
+     "tipo": "Vista",
+     "horas": 1,
+     "lat": -33.41803,
+     "lon": -70.60675,
+     "descricao": "Mirante no prédio mais alto da América Latina.",
+     "fecha": [],
+     "gps": "Sky Costanera, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Costanera_Center_at_evening_%28cropped%29.jpg/960px-Costanera_Center_at_evening_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "javier · CC BY 2.0"
+    },
+    {
+     "nome": "Mercado Central",
+     "tipo": "Sabor",
+     "horas": 1.5,
+     "lat": -33.43357,
+     "lon": -70.64897,
+     "descricao": "Frutos do mar frescos sob uma estrutura de ferro de 1872.",
+     "fecha": [],
+     "gps": "Mercado Central, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mercado_Central_de_Santiago%2C_Santiago_20190715_06.jpg/960px-Mercado_Central_de_Santiago%2C_Santiago_20190715_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Carlos Figueroa Rojas · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Vinícola Concha y Toro",
+     "tipo": "Bate e volta",
+     "horas": 4,
+     "lat": -33.63558,
+     "lon": -70.57455,
+     "descricao": "Visita à adega do Casillero del Diablo, a 40 minutos do centro.",
+     "fecha": [],
+     "gps": "Vinícola Concha y Toro, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Conchaytoro.jpg/960px-Conchaytoro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Michaël Lejeune · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Valle Nevado",
+     "tipo": "Bate e volta",
+     "horas": 9,
+     "lat": -33.35435,
+     "lon": -70.24916,
+     "descricao": "Estação de esqui no inverno e passeio de montanha no verão.",
+     "fecha": [],
+     "gps": "Valle Nevado, Santiago",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vista_de_Valle_Nevado.jpg/960px-Vista_de_Valle_Nevado.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Jimmy Baikovicius · CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "id": "cancun",
+   "nome": "Cancún",
+   "sub": "México · mar turquesa e ruínas maias",
+   "pais": "México",
+   "sigla": "MX",
+   "cor": "#0891B2",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Praia Delfines",
+     "tipo": "Praia",
+     "horas": 3,
+     "lat": 21.16056,
+     "lon": -86.8475,
+     "descricao": "A praia pública com o mar mais azul e o letreiro colorido de Cancún.",
+     "fecha": [],
+     "gps": "Praia Delfines, Cancún",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cancun_Strand_Luftbild_%2822143397586%29.jpg/960px-Cancun_Strand_Luftbild_%2822143397586%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "dronepicr · CC BY 2.0"
+    },
+    {
+     "nome": "Isla Mujeres",
+     "tipo": "Bate e volta",
+     "horas": 7,
+     "lat": 21.23333,
+     "lon": -86.73333,
+     "descricao": "Balsa de 20 minutos até a Praia Norte, de água rasa e calma.",
+     "fecha": [],
+     "gps": "Isla Mujeres, Cancún",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Birds_eye_view_of_Isla_Mujeres_%284257542920%29.jpg/960px-Birds_eye_view_of_Isla_Mujeres_%284257542920%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Šarūnas Burdulis from USA · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Museu Subaquático MUSA",
+     "tipo": "Natureza",
+     "horas": 3,
+     "lat": 21.07626,
+     "lon": -86.8462,
+     "descricao": "Esculturas no fundo do mar para ver de snorkel ou mergulho.",
+     "fecha": [],
+     "gps": "Museu Subaquático MUSA, Cancún",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/DSCN0626_%2814108251890%29.jpg/960px-DSCN0626_%2814108251890%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "allenran 917 from Tampa, USA · CC BY 2.0"
+    },
+    {
+     "nome": "Chichén Itzá",
+     "tipo": "Bate e volta",
+     "horas": 11,
+     "lat": 20.68286,
+     "lon": -88.56858,
+     "descricao": "A grande pirâmide maia, uma das sete maravilhas do mundo moderno.",
+     "fecha": [],
+     "gps": "Chichén Itzá, Cancún",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/960px-Chichen_Itza_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Daniel Schwen · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Xcaret",
+     "tipo": "Família",
+     "horas": 9,
+     "lat": 20.58139,
+     "lon": -87.11904,
+     "descricao": "Parque com rios subterrâneos, cultura mexicana e um grande espetáculo à noite.",
+     "fecha": [],
+     "gps": "Xcaret, Cancún",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_Beach_at_Xcaret_Park.jpg/960px-The_Beach_at_Xcaret_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "FeldBum · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Tulum",
+     "tipo": "Bate e volta",
+     "horas": 8,
+     "lat": 21.16056,
+     "lon": -86.8475,
+     "descricao": "Ruínas maias à beira de um mar caribenho.",
+     "fecha": [],
+     "gps": "Tulum, Cancún",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/960px-Tulum_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Popo le Chien · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Playa del Carmen",
+     "tipo": "Bate e volta",
+     "horas": 6,
+     "lat": 20.62814,
+     "lon": -87.0755,
+     "descricao": "A Quinta Avenida de lojas e restaurantes, a uma hora de Cancún.",
+     "fecha": [],
+     "gps": "Playa del Carmen, Cancún",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/PlayadelCarmen3.png/960px-PlayadelCarmen3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": " · CC BY 4.0"
+    },
+    {
+     "nome": "Zona Arqueológica El Rey",
+     "tipo": "História",
+     "horas": 1.5,
+     "lat": 21.16056,
+     "lon": -86.8475,
+     "descricao": "Ruínas maias dentro da própria zona hoteleira, com iguanas por todo lado.",
+     "fecha": [],
+     "gps": "Zona Arqueológica El Rey, Cancún",
+     "foto": null,
+     "credito": ""
+    }
+   ]
+  },
+  {
+   "id": "nova-york",
+   "nome": "Nova York",
+   "sub": "Estados Unidos · arranha-céus, museus e Broadway",
+   "pais": "Estados Unidos",
+   "sigla": "NY",
+   "cor": "#1E3A8A",
+   "destaque": true,
+   "lugares": [
+    {
+     "nome": "Times Square",
+     "tipo": "Bairro",
+     "horas": 1,
+     "lat": 40.7575,
+     "lon": -73.9858,
+     "descricao": "Telões e luzes no coração dos teatros da Broadway. Volte à noite.",
+     "fecha": [],
+     "gps": "Times Square, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/New_york_times_square-terabass.jpg/960px-New_york_times_square-terabass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Terabass · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Central Park",
+     "tipo": "Parque",
+     "horas": 3,
+     "lat": 40.78222,
+     "lon": -73.96528,
+     "descricao": "Lagos, pontes e o Strawberry Fields. Dá para alugar bicicleta.",
+     "fecha": [],
+     "gps": "Central Park, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg/960px-Global_Citizen_Festival_Central_Park_New_York_City_from_NYonAir_%2815351915006%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Anthony Quintano from Hillsborough, NJ, Un… · CC BY 2.0"
+    },
+    {
+     "nome": "Estátua da Liberdade",
+     "tipo": "História",
+     "horas": 4,
+     "lat": 40.68917,
+     "lon": -74.04444,
+     "descricao": "Barco até a ilha da estátua e a Ilha Ellis. Compre o bilhete com antecedência.",
+     "fecha": [],
+     "gps": "Estátua da Liberdade, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/960px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "AskALotl · CC0"
+    },
+    {
+     "nome": "Empire State Building",
+     "tipo": "Vista",
+     "horas": 1.5,
+     "lat": 40.7483,
+     "lon": -73.9856,
+     "descricao": "O mirante clássico no 86º andar, aberto até tarde.",
+     "fecha": [],
+     "gps": "Empire State Building, Nova York",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "credito": "Sam Valadi · Public domain"
+    },
+    {
+     "nome": "Museu Metropolitano",
+     "tipo": "Cultura",
+     "horas": 3,
+     "lat": 40.7794,
+     "lon": -73.9631,
+     "descricao": "Um dos maiores museus de arte do mundo, na beira do Central Park.",
+     "fecha": [
+      3
+     ],
+     "gps": "Museu Metropolitano, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg/960px-Metropolitan_Museum_of_Art_%28The_Met%29_-_Central_Park%2C_NYC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Hugo Schneider · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Memorial 11 de Setembro",
+     "tipo": "História",
+     "horas": 2,
+     "lat": 40.71169,
+     "lon": -74.01361,
+     "descricao": "As duas piscinas no lugar das torres e o museu da tragédia.",
+     "fecha": [],
+     "gps": "Memorial 11 de Setembro, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/9-11_Memorial_and_Museum_%2828815276064%29.jpg/960px-9-11_Memorial_and_Museum_%2828815276064%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Paul Sableman · CC BY 2.0"
+    },
+    {
+     "nome": "Ponte do Brooklyn",
+     "tipo": "Passeio",
+     "horas": 1.5,
+     "lat": 40.7057,
+     "lon": -73.9964,
+     "descricao": "Atravesse a pé até Dumbo para a foto clássica de Manhattan.",
+     "fecha": [],
+     "gps": "Ponte do Brooklyn, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg/960px-Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach%2C_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Christian David · CC BY-SA 4.0"
+    },
+    {
+     "nome": "High Line",
+     "tipo": "Parque",
+     "horas": 1.5,
+     "lat": 40.74308,
+     "lon": -74.00726,
+     "descricao": "Jardim suspenso numa antiga linha de trem, até os Hudson Yards.",
+     "fecha": [],
+     "gps": "High Line, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/High_Line_Park%2C_Section_1a.jpg/960px-High_Line_Park%2C_Section_1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Dansnguyen · CC0"
+    },
+    {
+     "nome": "Rockefeller Center",
+     "tipo": "Vista",
+     "horas": 1.5,
+     "lat": 40.75926,
+     "lon": -73.97996,
+     "descricao": "O mirante Top of the Rock e, no fim do ano, a árvore e a pista de patinação.",
+     "fecha": [],
+     "gps": "Rockefeller Center, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Rockefeller_Center_logo.svg/960px-Rockefeller_Center_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Rockefeller Group/Mitsubishi Estate · Public domain"
+    },
+    {
+     "nome": "Quinta Avenida",
+     "tipo": "Compras",
+     "horas": 2,
+     "lat": 40.80216,
+     "lon": -73.94537,
+     "descricao": "Lojas de grife e a Catedral de São Patrício.",
+     "fecha": [],
+     "gps": "Quinta Avenida, Nova York",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Photograph_of_Fifth_Avenue_from_the_Metropolitan%E2%80%94New_York_City.jpg/960px-Photograph_of_Fifth_Avenue_from_the_Metropolitan%E2%80%94New_York_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "A. Balet · CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "id": "miami",
+   "nome": "Miami",
+   "sub": "Estados Unidos · praia, art déco e compras",
+   "pais": "Estados Unidos",
+   "sigla": "FL",
+   "cor": "#DB2777",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "South Beach",
+     "tipo": "Praia",
+     "horas": 3,
+     "lat": 25.77443,
+     "lon": -80.13324,
+     "descricao": "Areia branca, postos de salva-vidas coloridos e o agito da Ocean Drive.",
+     "fecha": [],
+     "gps": "South Beach, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ocean_drive_day_2009j.JPG/960px-Ocean_drive_day_2009j.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "chensiyuan · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Ocean Drive e Art Déco",
+     "tipo": "Bairro",
+     "horas": 1.5,
+     "lat": 25.61056,
+     "lon": -80.4972,
+     "descricao": "Prédios art déco em tons pastel, iluminados em neon à noite.",
+     "fecha": [],
+     "gps": "Ocean Drive e Art Déco, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/SouthBeachMiamiBeach.jpg/960px-SouthBeachMiamiBeach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Massimo Catarinella · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Wynwood Walls",
+     "tipo": "Cultura",
+     "horas": 1.5,
+     "lat": 25.77528,
+     "lon": -80.20889,
+     "descricao": "Galeria a céu aberto com grafites de artistas do mundo todo.",
+     "fecha": [],
+     "gps": "Wynwood Walls, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Midtownmiamicenter.jpg/960px-Midtownmiamicenter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Marc Averette · Public domain"
+    },
+    {
+     "nome": "Little Havana",
+     "tipo": "Bairro",
+     "horas": 2,
+     "lat": 25.77528,
+     "lon": -80.20889,
+     "descricao": "A Calle Ocho, com charutos, café cubano e dominó no parque.",
+     "fecha": [],
+     "gps": "Little Havana, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Little_Havana_Dominos_Park.JPG/960px-Little_Havana_Dominos_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Infrogmation of New Orleans · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Bayside Marketplace",
+     "tipo": "Compras",
+     "horas": 2,
+     "lat": 25.77528,
+     "lon": -80.20889,
+     "descricao": "Lojas e passeios de barco pela baía de Biscayne.",
+     "fecha": [],
+     "gps": "Bayside Marketplace, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bayside%2C_Miami%2C_Florida_June_2021_-_03.jpg/960px-Bayside%2C_Miami%2C_Florida_June_2021_-_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Sharon Hahn Darlin · CC BY 2.0"
+    },
+    {
+     "nome": "Vizcaya",
+     "tipo": "História",
+     "horas": 2,
+     "lat": 25.61056,
+     "lon": -80.4972,
+     "descricao": "Mansão de 1916 com jardins italianos à beira da baía.",
+     "fecha": [
+      2
+     ],
+     "gps": "Vizcaya, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Villa_Vizcaya_20110228.jpg/960px-Villa_Vizcaya_20110228.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Averette · CC BY 3.0"
+    },
+    {
+     "nome": "Sawgrass Mills",
+     "tipo": "Compras",
+     "horas": 5,
+     "lat": 26.15722,
+     "lon": -80.2861,
+     "descricao": "Um dos maiores outlets dos Estados Unidos, a 45 minutos de Miami.",
+     "fecha": [],
+     "gps": "Sawgrass Mills, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/SawgrassMills14.jpg/960px-SawgrassMills14.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Daquella manera · CC0"
+    },
+    {
+     "nome": "Everglades",
+     "tipo": "Bate e volta",
+     "horas": 5,
+     "lat": 25.75752,
+     "lon": -80.76641,
+     "descricao": "Passeio de aerobarco pelos pântanos, para ver jacarés de perto.",
+     "fecha": [],
+     "gps": "Everglades, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg/960px-Sunset_over_the_River_of_Grass%2C_NPSphoto%2C_G.Gardner_%289255157507%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Everglades NPS from Homestead, Florida, Un… · Public domain"
+    },
+    {
+     "nome": "Key Biscayne",
+     "tipo": "Praia",
+     "horas": 4,
+     "lat": 25.77528,
+     "lon": -80.20889,
+     "descricao": "Praias tranquilas e o farol histórico do Bill Baggs State Park.",
+     "fecha": [],
+     "gps": "Key Biscayne, Miami",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Miami-Dade_County_Florida_Incorporated_and_Unincorporated_areas_Key_Biscayne_Highlighted.svg/960px-Miami-Dade_County_Florida_Incorporated_and_Unincorporated_areas_Key_Biscayne_Highlighted.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Arkyan · CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "id": "paris",
+   "nome": "Paris",
+   "sub": "França · museus, cafés e o Sena",
+   "pais": "França",
+   "sigla": "FR",
+   "cor": "#1D4ED8",
+   "destaque": true,
+   "lugares": [
+    {
+     "nome": "Torre Eiffel",
+     "tipo": "Vista",
+     "horas": 2.5,
+     "lat": 48.85822,
+     "lon": 2.2945,
+     "descricao": "Suba de elevador ou de escada. Compre o ingresso pelo site oficial.",
+     "fecha": [],
+     "gps": "Torre Eiffel, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Benh LIEU SONG · Public domain"
+    },
+    {
+     "nome": "Museu do Louvre",
+     "tipo": "Cultura",
+     "horas": 3.5,
+     "lat": 48.8611,
+     "lon": 2.3358,
+     "descricao": "A Mona Lisa e milhares de obras. Reserve o horário de entrada.",
+     "fecha": [
+      2
+     ],
+     "gps": "Museu do Louvre, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Benh LIEU SONG (Flickr) · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Catedral de Notre-Dame",
+     "tipo": "História",
+     "horas": 1,
+     "lat": 48.85306,
+     "lon": 2.35,
+     "descricao": "Reaberta após o incêndio de 2019, na Île de la Cité.",
+     "fecha": [],
+     "gps": "Catedral de Notre-Dame, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Ali Sabbagh · CC0"
+    },
+    {
+     "nome": "Arco do Triunfo e Champs-Élysées",
+     "tipo": "Passeio",
+     "horas": 2,
+     "lat": 48.87378,
+     "lon": 2.29503,
+     "descricao": "Do alto do arco se vê a avenida mais famosa da cidade.",
+     "fecha": [],
+     "gps": "Arco do Triunfo e Champs-Élysées, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/960px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "ZeusUpsistos · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Montmartre e Sacré-Cœur",
+     "tipo": "Bairro",
+     "horas": 2.5,
+     "lat": 48.88667,
+     "lon": 2.34278,
+     "descricao": "Ruas de pintores e a basílica branca no ponto mais alto de Paris.",
+     "fecha": [],
+     "gps": "Montmartre e Sacré-Cœur, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Le_sacre_coeur.jpg/960px-Le_sacre_coeur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Tonchino · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Museu d'Orsay",
+     "tipo": "Cultura",
+     "horas": 2.5,
+     "lat": 48.85997,
+     "lon": 2.32653,
+     "descricao": "Os impressionistas numa antiga estação de trem.",
+     "fecha": [
+      1
+     ],
+     "gps": "Museu d'Orsay, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg/960px-Mus%C3%A9e_d%27Orsay%2C_North-West_view%2C_Paris_7e_140402.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "DXR · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Passeio de barco no Sena",
+     "tipo": "Passeio",
+     "horas": 1,
+     "lat": 48.86056,
+     "lon": 2.29444,
+     "descricao": "Uma hora de barco passando pelos principais monumentos.",
+     "fecha": [],
+     "gps": "Passeio de barco no Sena, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Bercy%2C_Paris_01.jpg/960px-Bercy%2C_Paris_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Mortimer62 · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Jardim de Luxemburgo",
+     "tipo": "Parque",
+     "horas": 1.5,
+     "lat": 48.84694,
+     "lon": 2.33722,
+     "descricao": "Cadeiras verdes, fontes e o palácio do Senado.",
+     "fecha": [],
+     "gps": "Jardim de Luxemburgo, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LuxembourgMontparnasse.JPG/960px-LuxembourgMontparnasse.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Kirua · Public domain"
+    },
+    {
+     "nome": "Palácio de Versalhes",
+     "tipo": "Bate e volta",
+     "horas": 6,
+     "lat": 48.8047,
+     "lon": 2.1203,
+     "descricao": "O palácio de Luís XIV e seus jardins, a 40 minutos de trem.",
+     "fecha": [
+      1
+     ],
+     "gps": "Palácio de Versalhes, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/960px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "ToucanWings · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Disneyland Paris",
+     "tipo": "Família",
+     "horas": 9,
+     "lat": 48.8725,
+     "lon": 2.77611,
+     "descricao": "Dois parques a 40 minutos do centro, de trem.",
+     "fecha": [],
+     "gps": "Disneyland Paris, Paris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/88/Sleeping_Beauty_Castle%2C_Disneyland%2C_Paris.jpg/960px-Sleeping_Beauty_Castle%2C_Disneyland%2C_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "roma",
+   "nome": "Roma",
+   "sub": "Itália · história a céu aberto",
+   "pais": "Itália",
+   "sigla": "IT",
+   "cor": "#9A3412",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Coliseu",
+     "tipo": "História",
+     "horas": 2.5,
+     "lat": 41.8903,
+     "lon": 12.4922,
+     "descricao": "O anfiteatro mais famoso do mundo. O ingresso vale também para o Fórum.",
+     "fecha": [],
+     "gps": "Coliseu, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "FeaturedPics · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Fórum Romano e Palatino",
+     "tipo": "História",
+     "horas": 2.5,
+     "lat": 41.89206,
+     "lon": 12.48672,
+     "descricao": "O centro da Roma antiga, entre templos e colunas.",
+     "fecha": [],
+     "gps": "Fórum Romano e Palatino, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/960px-Foro_Romano_Musei_Capitolini_Roma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "This Photo was taken by Wolfgang Moroder. … · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Museus do Vaticano e Capela Sistina",
+     "tipo": "Cultura",
+     "horas": 4,
+     "lat": 41.90296,
+     "lon": 12.45438,
+     "descricao": "Reserve com antecedência. Fechados aos domingos, exceto o último do mês.",
+     "fecha": [
+      0
+     ],
+     "gps": "Museus do Vaticano e Capela Sistina, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Musei_vaticani_Coat_of_Arms.svg/960px-Musei_vaticani_Coat_of_Arms.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Original: Fabio Mochi Vector: Kaidor · CC BY 4.0"
+    },
+    {
+     "nome": "Basílica de São Pedro",
+     "tipo": "Cultura",
+     "horas": 2,
+     "lat": 41.90222,
+     "lon": 12.45333,
+     "descricao": "A maior igreja do mundo. Suba à cúpula para a vista da praça.",
+     "fecha": [],
+     "gps": "Basílica de São Pedro, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/960px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Alvesgaspar · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Fontana di Trevi",
+     "tipo": "Vista",
+     "horas": 0.5,
+     "lat": 41.90094,
+     "lon": 12.4833,
+     "descricao": "Jogue a moeda de costas para voltar a Roma. Vá cedo para fugir da multidão.",
+     "fecha": [],
+     "gps": "Fontana di Trevi, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "NikonZ7II · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Panteão",
+     "tipo": "História",
+     "horas": 1,
+     "lat": 41.89293,
+     "lon": 12.4854,
+     "descricao": "Templo de quase dois mil anos com a cúpula aberta para o céu.",
+     "fecha": [],
+     "gps": "Panteão, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "NikonZ7II · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Piazza Navona",
+     "tipo": "Bairro",
+     "horas": 1,
+     "lat": 41.89858,
+     "lon": 12.47312,
+     "descricao": "Praça barroca com fontes de Bernini, artistas e cafés.",
+     "fecha": [],
+     "gps": "Piazza Navona, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Piazza_Navona_%28Rome%29_at_night.jpg/960px-Piazza_Navona_%28Rome%29_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "NikonZ7II · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Escadaria da Praça de Espanha",
+     "tipo": "Passeio",
+     "horas": 1,
+     "lat": 41.90611,
+     "lon": 12.48278,
+     "descricao": "Os degraus mais famosos de Roma, perto das lojas da Via Condotti.",
+     "fecha": [],
+     "gps": "Escadaria da Praça de Espanha, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Piazza_di_Spagna_%28Rome%29_0004.jpg/960px-Piazza_di_Spagna_%28Rome%29_0004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Arnaud 25 · CC BY-SA 3.0"
+    },
+    {
+     "nome": "Trastevere",
+     "tipo": "Bairro",
+     "horas": 2.5,
+     "lat": 41.88722,
+     "lon": 12.46556,
+     "descricao": "Ruelas cheias de hera e as melhores trattorias para o jantar.",
+     "fecha": [],
+     "gps": "Trastevere, Roma",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Maria_in_Trastevere_fountain.jpg/960px-Santa_Maria_in_Trastevere_fountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Jensens · Public domain"
+    }
+   ]
+  },
+  {
+   "id": "madri",
+   "nome": "Madri",
+   "sub": "Espanha · museus, praças e tapas",
+   "pais": "Espanha",
+   "sigla": "ES",
+   "cor": "#A16207",
+   "destaque": false,
+   "lugares": [
+    {
+     "nome": "Museu do Prado",
+     "tipo": "Cultura",
+     "horas": 3,
+     "lat": 40.41379,
+     "lon": -3.69204,
+     "descricao": "Velázquez, Goya e El Greco. Entrada gratuita nas últimas horas do dia.",
+     "fecha": [],
+     "gps": "Museu do Prado, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/960px-Museo_del_Prado_2016_%2825185969599%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Emilio J. Rodríguez Posada · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Palácio Real",
+     "tipo": "História",
+     "horas": 2,
+     "lat": 40.41674,
+     "lon": -3.71362,
+     "descricao": "O maior palácio real da Europa Ocidental, ainda usado em cerimônias.",
+     "fecha": [],
+     "gps": "Palácio Real, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/960px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Tim Adams · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Plaza Mayor",
+     "tipo": "História",
+     "horas": 1,
+     "lat": 40.383,
+     "lon": -3.67,
+     "descricao": "Praça do século XVII, com o sanduíche de lula nas ruas ao redor.",
+     "fecha": [],
+     "gps": "Plaza Mayor, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Madrid_Plaza_Mayor_%2848733706273%29.jpg/960px-Madrid_Plaza_Mayor_%2848733706273%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Jorge Franganillo · CC BY 2.0"
+    },
+    {
+     "nome": "Puerta del Sol",
+     "tipo": "Bairro",
+     "horas": 0.5,
+     "lat": 40.41686,
+     "lon": -3.70388,
+     "descricao": "O marco zero da Espanha e o relógio da virada do ano.",
+     "fecha": [],
+     "gps": "Puerta del Sol, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2026-09-03_-_Puerta_del_Sol_in_Madrid_Spain.jpg/960px-2026-09-03_-_Puerta_del_Sol_in_Madrid_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Matt Joseph · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Parque do Retiro",
+     "tipo": "Parque",
+     "horas": 2,
+     "lat": 40.383,
+     "lon": -3.67,
+     "descricao": "Lago com barquinhos e o Palácio de Cristal.",
+     "fecha": [],
+     "gps": "Parque do Retiro, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/MADRID_051116_MXALX_041.jpg/960px-MADRID_051116_MXALX_041.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Max Alexander / PromoMadrid · CC BY-SA 2.0"
+    },
+    {
+     "nome": "Mercado de San Miguel",
+     "tipo": "Sabor",
+     "horas": 1.5,
+     "lat": 40.41537,
+     "lon": -3.70902,
+     "descricao": "Mercado de ferro com tapas, presuntos e vinhos.",
+     "fecha": [],
+     "gps": "Mercado de San Miguel, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mercado_de_San_Miguel_2025.jpg/960px-Mercado_de_San_Miguel_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Fernando · CC BY-SA 4.0"
+    },
+    {
+     "nome": "Museu Reina Sofía",
+     "tipo": "Cultura",
+     "horas": 2,
+     "lat": 40.40805,
+     "lon": -3.69442,
+     "descricao": "Arte moderna e o Guernica de Picasso.",
+     "fecha": [
+      2
+     ],
+     "gps": "Museu Reina Sofía, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_logo.svg/960px-Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Unknown authorUnknown author · Public domain"
+    },
+    {
+     "nome": "Gran Vía",
+     "tipo": "Compras",
+     "horas": 2,
+     "lat": 40.42039,
+     "lon": -3.70669,
+     "descricao": "A avenida dos teatros, lojas e terraços com vista.",
+     "fecha": [],
+     "gps": "Gran Vía, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Edificio_Carri%C3%B3n_2007.jpg/960px-Edificio_Carri%C3%B3n_2007.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "No machine-readable author provided. Edesc… · Public domain"
+    },
+    {
+     "nome": "Toledo",
+     "tipo": "Bate e volta",
+     "horas": 8,
+     "lat": 39.85667,
+     "lon": -4.02444,
+     "descricao": "Cidade medieval das três culturas, a 30 minutos de trem-bala.",
+     "fecha": [],
+     "gps": "Toledo, Madri",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Toledo_%2837737041515%29.jpg/960px-Toledo_%2837737041515%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "credito": "Dmitry Dzhus from London · CC BY 2.0"
+    }
+   ]
   }
  ],
  "destaque_titulo": "Em alta nas férias"
