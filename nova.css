@@ -1,0 +1,47 @@
+/* Visual de dezembro de 2026 */
+.menu a{white-space:nowrap}
+.abertura{padding:0}
+.abertura .faixa{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;min-height:600px}
+.abertura .texto{padding:64px 0}
+.abertura h1{font-size:clamp(2.6rem,5.2vw,4.3rem)}
+.foto-abertura{position:absolute;margin:0;top:0;bottom:0;right:0;width:52%}
+.foto-abertura img{width:100%;height:100%;object-fit:cover;display:block;border-radius:300px 0 0 300px}
+.foto-abertura figcaption{position:absolute;right:0;bottom:0;background:rgba(1,36,72,.82);color:#fff;font-size:.8rem;padding:6px 14px;border-radius:12px 0 0 0}
+.rastros{z-index:1}
+.rastros i{left:auto;height:44px;transform-origin:right}
+.rastros i:nth-child(1){top:auto;bottom:108px;right:42%;width:13%}
+.rastros i:nth-child(2){top:auto;bottom:48px;right:38%;width:9%}
+.rastros i:nth-child(3){display:none}
+.destinos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.destinos a{text-decoration:none;display:block}
+.destinos img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:18px;margin-bottom:12px;transition:translate .2s}
+.destinos a:hover img{translate:0 -4px}
+.destinos strong{display:block;font-family:var(--serifa);font-size:1.3rem;font-weight:600;line-height:1.2}
+.destinos span{color:var(--tinta-suave)}
+.creditos{margin-top:22px;font-size:.82rem;color:var(--tinta-suave)}
+.videos{background:var(--marinho-fundo);color:#fff}
+.videos-topo{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;justify-content:space-between;margin-bottom:28px}
+.videos-topo p{color:#D5E1EF;max-width:56ch;margin-top:8px}
+.videos .vazado{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}
+.capas{grid-auto-columns:minmax(190px,232px);gap:18px}
+#como-funciona .faixa,#empresas .faixa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:64px}
+#como-funciona .sobre-titulo,#empresas .sobre-titulo{margin:0}
+.passos,.motivos{display:block;padding:0}
+.passo,.motivos div{border:0;border-bottom:1px solid var(--linha);border-radius:0;padding:0 0 22px;margin-bottom:22px}
+.passo:last-child,.motivos div:last-child{border:0;margin:0;padding:0}
+.passo h3{margin:0}.passo p,.motivos p{max-width:60ch}
+.historia{font-size:1.15rem;max-width:62ch;margin:0 0 22px}
+.nome{fill:var(--marca-texto)}
+@media (max-width:860px){
+.abertura .faixa{display:block;min-height:0}
+.abertura .texto{padding:30px 0 44px}
+.foto-abertura{position:relative;width:auto;margin-left:28px;height:300px}
+.foto-abertura img{border-radius:150px 0 0 150px}
+.foto-abertura figcaption{font-size:.8rem;left:90px;right:0}
+.rastros i{height:26px}
+.rastros i:nth-child(1){top:200px;bottom:auto;right:auto;left:-20px;width:34%}
+.rastros i:nth-child(2){top:238px;bottom:auto;right:auto;left:-20px;width:22%}
+.destinos{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+#como-funciona .faixa,#empresas .faixa{grid-template-columns:minmax(0,1fr);gap:28px}
+.capas{grid-auto-columns:62%}}
+@media (max-width:720px){.dica{grid-template-columns:minmax(0,1fr);gap:4px}.dica .tema{width:auto;padding:0}}

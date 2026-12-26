@@ -126,6 +126,7 @@ footer h3{color:#fff;font-size:1rem;margin-bottom:8px}
 footer a{color:#fff}
 </style>
 <link rel="stylesheet" href="anima.css">
+<link rel="stylesheet" href="nova.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -136,7 +137,7 @@ footer a{color:#fff}
 <header class="topo"><div class="faixa">
   <a class="marca" href="#inicio" aria-label="Play Turismo, início"><svg><use href="#logo"/></svg></a>
   <nav class="menu" aria-label="Seções">
-    <a href="roteiro/">Planeje seus passeios</a><a href="#promocoes">Promoções</a><a href="#como-funciona">Como funciona</a><a href="#dicas">Dicas de viagem</a><a href="#empresas">Para empresas</a><a href="#equipe">Área da equipe</a>
+    <a href="roteiro/">Planeje seus passeios</a><a href="#promocoes">Promoções</a><a href="#destinos">Destinos</a><a href="#videos">Vídeos</a><a href="#como-funciona">Como funciona</a><a href="#dicas">Dicas de viagem</a><a href="#empresas">Para empresas</a>
   </nav>
   <a class="botao pequeno" href="#cotacao">Pedir cotação</a>
 </div></header>
@@ -144,25 +145,21 @@ footer a{color:#fff}
 <main id="inicio">
 <div class="abertura">
   <div class="rastros" aria-hidden="true"><i></i><i></i><i></i></div>
-  <svg class="play-fundo" viewBox="0 0 200 200" aria-hidden="true"><path d="M62 34 L168 100 L62 166 Z" fill="none" stroke="#0B4A8A" stroke-width="20" stroke-linejoin="round"/></svg>
+  <figure class="foto-abertura"><img src="foto-noronha.jpg" width="960" height="636" alt="Baía dos Porcos, em Fernando de Noronha, vista do alto"><figcaption>Baía dos Porcos, Fernando de Noronha. Foto: Guilherme Jofili, CC BY 2.0</figcaption></figure>
   <div class="faixa">
     <div class="texto">
       <h1>Aperte o <em>play</em> na sua próxima viagem.</h1>
       <p>Agência de Brasília para lazer e viagens a trabalho. A gente compara as operadoras por você e entrega o roteiro pronto, com passagem, hotel, traslado e passeio.</p>
       <div class="acoes"><a class="botao" href="#cotacao">Pedir cotação</a><a class="botao vazado" href="roteiro/">Planeje seus passeios</a></div>
     </div>
-    <div class="prova">
-      <div><b>2016</b><span>é o ano em que a Play Turismo abriu as portas em Brasília.</span></div>
-      <div><b>20+</b><span>anos de experiência de cada profissional da nossa equipe.</span></div>
-      <div><b>1</b><span>pedido só: nós buscamos nas várias operadoras e trazemos a melhor tarifa.</span></div>
-    </div>
+    
   </div>
 </div>
 
 <div class="esteira"><div class="fita"><span>Passagens aéreas</span><span>Hotéis no Brasil e no mundo</span><span>Cruzeiros</span><span>Locação de carro</span><span>Ingressos de parques</span><span>Seguro viagem</span><span>Traslados e passeios</span><span>Viagens a trabalho</span><span>Grupos</span><span aria-hidden="true">Passagens aéreas</span><span aria-hidden="true">Hotéis no Brasil e no mundo</span><span aria-hidden="true">Cruzeiros</span><span aria-hidden="true">Locação de carro</span><span aria-hidden="true">Ingressos de parques</span><span aria-hidden="true">Seguro viagem</span><span aria-hidden="true">Traslados e passeios</span><span aria-hidden="true">Viagens a trabalho</span><span aria-hidden="true">Grupos</span></div></div>
 
 <section id="promocoes"><div class="faixa">
-  <div class="sobre-titulo"><span class="olho">Ofertas com prazo</span><h2>Promoções da <em>semana</em></h2>
+  <div class="sobre-titulo"><h2>Promoções da semana</h2>
   <p>Ofertas das nossas operadoras parceiras. Cada uma sai do ar quando vence.</p></div>
   <div class="grade">
     <article class="promo" data-ate="2026-12-07"><div class="capa" style="background:linear-gradient(180deg,rgba(1,36,72,.15),rgba(1,36,72,.82)),url(foto-madri-16x9.jpg) center/cover;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end"><small style="color:#fff">Saindo de São Paulo · voo direto LATAM</small><h3>Madri de Executiva</h3></div><div class="miolo"> <ul><li>Só o aéreo em classe executiva, ida e volta com taxas: R$ 13.920 por pessoa (de R$ 24.162, 42% de desconto), em até 4x sem juros</li><li>Aéreo + 7 noites no hotel Riu Plaza España, 4 estrelas na Gran Vía, com café da manhã, de 13 a 21/02/2027: R$ 19.355,27 por pessoa em quarto duplo</li><li>Outras datas de ida entre 31/01 e 31/03/2027, sob consulta</li><li>Traslado e seguro viagem: opcionais, sujeitos a cotação</li></ul> <p class="preco">A partir de R$ 13.920 por pessoa</p> <p class="regras">Valores por pessoa. Aéreo LATAM em classe executiva, voo direto São Paulo–Madri, emitido via OTT Consolidadora, válido somente nas datas da promoção e enquanto houver disponibilidade. Hotel em quarto Deluxe Twin, ocupação dupla, operado por EHTL Viagens. Trecho até São Paulo, traslado e seguro viagem não inclusos. Tarifa sujeita a alteração e a disponibilidade, sem aviso prévio. Imagem ilustrativa. <b>Valores de referência de 30/11/2026.</b></p> <a class="botao pequeno" href="#cotacao" data-destino="Madri de Executiva">Quero esta</a></div></article>
@@ -185,31 +182,33 @@ footer a{color:#fff}
   </div>
 </div></section>
 
+<section id="destinos"><div class="faixa"><div class="sobre-titulo"><h2>Para onde você quer ir?</h2><p>Toque num destino e ele já entra no seu pedido de cotação.</p></div><div class="destinos"><a href="#cotacao" data-destino="Porto de Galinhas"><img src="foto-porto-de-galinhas.jpg" alt="Porto de Galinhas" loading="lazy"><strong>Porto de Galinhas</strong><span>Piscinas naturais e jangada</span></a><a href="#cotacao" data-destino="Maceió"><img src="foto-maceio.jpg" alt="Maceió" loading="lazy"><strong>Maceió</strong><span>Mar verde e coqueiros</span></a><a href="#cotacao" data-destino="Gramado"><img src="foto-gramado.jpg" alt="Gramado" loading="lazy"><strong>Gramado</strong><span>Serra, chocolate e Natal Luz</span></a><a href="#cotacao" data-destino="Jericoacoara"><img src="foto-jericoacoara.jpg" alt="Jericoacoara" loading="lazy"><strong>Jericoacoara</strong><span>Dunas, lagoas e pôr do sol</span></a></div><p class="creditos">Fotos: Porto de Galinhas, Jobosco, CC BY-SA 4.0; Maceió, Marinelson Almeida, CC BY 2.0; Gramado, Yeuxpapilon, CC BY-SA 4.0; Jericoacoara, Daniel BP BR, CC0.</p></div></section>
+
+<section id="videos" class="videos" hidden><div class="faixa">
+  <div class="videos-topo"><div><h2>Dutra pelo mundo</h2><p>Dicas rápidas do Marcus Dutra, que trabalha com turismo desde 1989. Toque numa capa para assistir.</p></div><a class="botao vazado" href="https://www.youtube.com/@dutrapelomundo" target="_blank" rel="noopener">Ver o canal</a></div>
+  <div class="capas" id="capas" tabindex="0" aria-label="Vídeos do canal"></div>
+</div></section>
+
 <section id="como-funciona"><div class="faixa">
-  <div class="sobre-titulo"><span class="olho">Como funciona</span><h2>Do pedido ao embarque em <em>três passos</em></h2><p>Você fala com uma pessoa só e recebe tudo num orçamento único.</p></div>
-  <div class="passos"><div class="trilho" aria-hidden="true"><i></i></div>
-    <div class="passo"><b>1</b><h3>Você conta o que precisa</h3><p>Destino, datas e quem viaja. Pode ser pelo formulário, pelo WhatsApp ou por telefone.</p></div>
-    <div class="passo"><b>2</b><h3>A gente compara as operadoras</h3><p>Buscamos passagem, hotel, traslado e passeio em vários fornecedores e separamos a melhor tarifa.</p></div>
-    <div class="passo"><b>3</b><h3>Você recebe o orçamento pronto</h3><p>Valores e condições num documento só. Nada é reservado antes do seu sim.</p></div>
+  <div class="sobre-titulo"><h2>Do pedido ao embarque em três passos</h2><p>Você fala com uma pessoa só e recebe tudo num orçamento único.</p></div>
+  <div class="passos">
+    <div class="passo"><h3>Você conta o que precisa</h3><p>Destino, datas e quem viaja. Pode ser pelo formulário, pelo WhatsApp ou por telefone.</p></div>
+    <div class="passo"><h3>A gente compara as operadoras</h3><p>Buscamos passagem, hotel, traslado e passeio em vários fornecedores e separamos a melhor tarifa.</p></div>
+    <div class="passo"><h3>Você recebe o orçamento pronto</h3><p>Valores e condições num documento só. Nada é reservado antes do seu sim.</p></div>
   </div>
 </div></section>
 
 <section id="dicas" class="dicas"><div class="faixa">
-  <div class="sobre-titulo"><span class="olho">Antes de embarcar</span><h2>Dicas de <em>viagem</em></h2><p>O que a gente repete para todo cliente antes do embarque.</p></div>
+  <div class="sobre-titulo"><h2>Dicas de viagem</h2><p>O que a gente repete para todo cliente antes do embarque.</p></div>
   <article class="dica"><span class="tema">Bagagem</span><div><h3>Ponha um rastreador dentro da mala despachada</h3><p>Se a mala não aparecer na esteira, você mostra à companhia onde ela está. Registre a ocorrência no balcão antes de sair da área de desembarque e guarde o protocolo.</p></div></article>
   <article class="dica"><span class="tema">Documentos</span><div><h3>Confira a validade do passaporte na hora de comprar</h3><p>Muitos países pedem pelo menos seis meses de validade a contar da data da viagem. Em viagens pela América do Sul, o documento de identidade precisa estar em bom estado e ter menos de dez anos.</p></div></article>
   <article class="dica"><span class="tema">Aeroporto</span><div><h3>Voo alterado: peça tudo por escrito</h3><p>Atraso, cancelamento ou troca de horário dão direito a assistência da companhia. Peça a declaração do ocorrido no balcão e guarde os comprovantes de gastos.</p></div></article>
   <article class="dica"><span class="tema">Dinheiro</span><div><h3>Leve mais de uma forma de pagamento</h3><p>Um cartão internacional, um segundo cartão de reserva e um pouco de dinheiro em espécie. Avise o banco da viagem para o cartão não ser bloqueado no primeiro uso.</p></div></article>
-  <div class="dutra" id="dutra" hidden>
-    <div class="dutra-topo"><div><span class="olho">Em vídeo</span><h3>Dutra pelo mundo</h3><p>Dicas rápidas do Marcus Dutra, que trabalha com turismo desde 1989. Toque numa capa para assistir.</p></div><a class="botao pequeno vazado" href="https://www.youtube.com/@dutrapelomundo" target="_blank" rel="noopener">Ver o canal</a></div>
-    <div class="capas" id="capas"></div>
-  </div>
 </div></section>
 
 <section id="empresas"><div class="faixa">
-  <div class="sobre-titulo"><span class="olho">Famílias, grupos e empresas</span><h2>Lazer ou trabalho, o atendimento é <em>o mesmo</em></h2><p>Atendemos famílias, grupos e empresas, com o mesmo time do começo ao fim.</p></div>
+  <div class="sobre-titulo"><h2>Lazer ou trabalho, o atendimento é o mesmo</h2><p>Atendemos famílias, grupos e empresas, com o mesmo time do começo ao fim.</p></div>
   <div class="motivos">
-    <div><h3>Várias operadoras, uma resposta</h3><p>Você não precisa pedir preço em cada lugar. Nós comparamos e mostramos a melhor opção.</p></div>
     <div><h3>Viagens corporativas</h3><p>Passagens, hotéis e carros para empresas, com pós-venda para remarcação, assento e bagagem.</p></div>
     <div><h3>Grupos e cruzeiros</h3><p>Viagens de incentivo, grupos fechados e cabines em bloco, com acompanhamento até a volta.</p></div>
     <div><h3>Gente que atende</h3><p>Consultores com décadas de mercado, por telefone, e-mail ou WhatsApp.</p></div>
@@ -217,7 +216,8 @@ footer a{color:#fff}
 </div></section>
 
 <section id="cotacao" class="cotacao"><div class="faixa">
-  <div class="sobre-titulo"><span class="olho">Fale com a gente</span><h2>Peça sua <em>cotação</em></h2><p>Escolha com quem falar ou monte o pedido logo abaixo. Nos dois casos, a conversa abre no seu WhatsApp.</p></div>
+  <div class="sobre-titulo"><h2>Peça sua cotação</h2><p>Escolha com quem falar ou monte o pedido logo abaixo. Nos dois casos, a conversa abre no seu WhatsApp.</p></div>
+  <p class="historia">A Play Turismo abriu as portas em Brasília em 2016, e cada profissional da equipe tem mais de 20 anos de experiência.</p>
   <div class="gente" id="gente">
     <a class="pessoa" data-zap="5561993148486" data-nome="Célia" target="_blank" rel="noopener"><span class="inicial">C</span><span class="quem"><strong>Célia</strong><small>Lazer e viagens de empresas</small></span><span class="chamar">Chamar no WhatsApp</span></a>
     <a class="pessoa" data-zap="5561981687173" data-nome="Neide" target="_blank" rel="noopener"><span class="inicial">N</span><span class="quem"><strong>Neide</strong><small>Lazer e viagens de empresas</small></span><span class="chamar">Chamar no WhatsApp</span></a>
@@ -245,10 +245,7 @@ footer a{color:#fff}
   </form>
 </div></section>
 
-<section id="equipe" class="equipe"><div class="faixa"><div class="caixa">
-  <div><h3>Área da equipe</h3><p>Aqui os consultores vão entrar com o próprio acesso, ligar os fornecedores e montar orçamentos comparando todos de uma vez. Esta parte ainda está em construção.</p></div>
-  <button class="botao vazado" type="button" disabled style="opacity:.6;cursor:not-allowed">Entrar (em breve)</button>
-</div></div></section>
+
 </main>
 
 <footer><div class="faixa">
@@ -273,7 +270,7 @@ fetch("videos.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(lista=>{
     const t=document.createElement("span"); t.textContent=v.titulo||"Assistir";
     a.append(img,t); caixa.append(a);
   });
-  if(caixa.children.length) document.getElementById("dutra").hidden=false;
+  if(caixa.children.length) document.getElementById("videos").hidden=false;
 }).catch(()=>{});
 </script>
 <script>

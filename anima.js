@@ -27,7 +27,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     animate(pals, { opacity: [0, 1], y: ["0.7em", "0em"] }, { duration: 0.7, delay: stagger(0.07, { startDelay: 0.15 }), ease: suave });
     animate(".abertura .texto p, .abertura .acoes", { opacity: [0, 1], y: [18, 0] }, { duration: 0.6, delay: stagger(0.12, { startDelay: 0.65 }), ease: suave });
-    animate(".prova div", { opacity: [0, 1], x: [40, 0] }, { duration: 0.6, delay: stagger(0.12, { startDelay: 0.4 }), ease: suave });
 
     // números contam até o valor final
     document.querySelectorAll(".prova b").forEach(b => {
