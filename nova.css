@@ -64,3 +64,16 @@
 #tela video{display:block;height:min(82vh,900px);max-width:94vw;aspect-ratio:9/16;border-radius:18px;background:#012448}
 #fechar{display:block;margin:0 0 10px auto;border:0;border-radius:999px;background:#fff;color:#012448;font:700 1rem var(--titulo);padding:12px 20px;cursor:pointer}
 @media (min-width:1000px){#promocoes .grade{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* compartilhar promoções */
+.partilha-titulo{font-size:.88rem;font-weight:600;margin-top:4px}
+.partilha{display:flex;flex-direction:column;gap:8px;margin-top:-4px}
+.partilha .botao{min-height:44px;cursor:pointer}
+.promo{scroll-margin-top:120px}
+.encerrada{scroll-margin-top:90px}
+@media (max-width:720px){.promo{scroll-margin-top:165px}}
+.promo.escolhida{outline:3px solid var(--laranja);outline-offset:3px}
+.encerrada .faixa{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+#tela .partilha{margin:12px 0 0}
+#tela .partilha .botao{background:#fff;color:#012448;box-shadow:none}
+#tela video{height:min(66vh,900px);margin-inline:auto}
