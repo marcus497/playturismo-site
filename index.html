@@ -126,7 +126,7 @@ footer h3{color:#fff;font-size:1rem;margin-bottom:8px}
 footer a{color:#fff}
 </style>
 <link rel="stylesheet" href="anima.css">
-<link rel="stylesheet" href="nova.css?v=3">
+<link rel="stylesheet" href="nova.css?v=4">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -269,12 +269,18 @@ document.querySelectorAll(".pessoa").forEach(a=>{a.href="https://wa.me/"+a.datas
 fetch("videos.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(lista=>{
   if(!Array.isArray(lista)||!lista.length) return;
   const caixa=document.getElementById("capas");
-  lista.slice(0,12).forEach(v=>{
+  const TOTAL=6, FIXOS=["1z92Mu2B70M","WFxcq8GyKvA"]; // fixos: seguro de viagem e visto americano
+  const VENCE=[["viradas inesquecíveis","2027-01-03"],["fim de ano","2027-01-03"],["janeiro","2027-01-31"]]; // titulo com esse trecho sai depois da data
+  const d=new Date(), hoje=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  const vale=v=>v&&v.id&&!VENCE.some(([t,ate])=>(v.titulo||"").toLowerCase().includes(t)&&(v.data||"")<=ate&&hoje>ate);
+  const fixos=FIXOS.map(id=>lista.find(v=>v&&v.id===id)).filter(Boolean);
+  const novos=lista.filter(v=>vale(v)&&!FIXOS.includes(v.id)).slice(0,TOTAL-fixos.length);
+  novos.concat(fixos).forEach(v=>{
     if(!v||!/^[\w-]{6,20}$/.test(v.id||"")) return;
     const a=document.createElement("a"); a.className="capa"; a.target="_blank"; a.rel="noopener";
     a.href=(v.curto?"https://www.youtube.com/shorts/":"https://www.youtube.com/watch?v=")+v.id;
-    const img=document.createElement("img"); img.loading="lazy"; img.alt=""; img.src="https://i.ytimg.com/vi/"+v.id+"/oar2.jpg";
-    img.onerror=()=>{img.onerror=null;img.src="https://i.ytimg.com/vi/"+v.id+"/hqdefault.jpg";};
+    const img=document.createElement("img"); img.loading="lazy"; img.alt=""; const base="https://i.ytimg.com/vi/"+v.id+"/", fila=["maxresdefault.jpg","oar2.jpg","hqdefault.jpg"]; // a nossa capa fica no centro da maxresdefault
+    img.onerror=()=>{ if(fila.length) img.src=base+fila.shift(); else img.onerror=null; }; img.src=base+fila.shift();
     const t=document.createElement("span"); t.textContent=v.titulo||"Assistir";
     a.append(img,t); caixa.append(a);
   });
