@@ -269,7 +269,7 @@ document.querySelectorAll(".pessoa").forEach(a=>{a.href="https://wa.me/"+a.datas
 fetch("videos.json",{cache:"no-store"}).then(r=>r.ok?r.json():[]).then(lista=>{
   if(!Array.isArray(lista)||!lista.length) return;
   const caixa=document.getElementById("capas");
-  const TOTAL=6, FIXOS=["1z92Mu2B70M","WFxcq8GyKvA"]; // fixos: seguro de viagem e visto americano
+  const TOTAL=6, FIXOS=["E11a-F25J8g","1z92Mu2B70M","WFxcq8GyKvA"]; // fixos: agencia de viagem, seguro de viagem e visto americano
   const VENCE=[["viradas inesquecíveis","2027-01-03"],["fim de ano","2027-01-03"],["janeiro","2027-01-31"]]; // titulo com esse trecho sai depois da data
   const d=new Date(), hoje=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
   const vale=v=>v&&v.id&&!VENCE.some(([t,ate])=>(v.titulo||"").toLowerCase().includes(t)&&(v.data||"")<=ate&&hoje>ate);
