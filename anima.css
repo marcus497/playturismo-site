@@ -1,6 +1,6 @@
 /* Acabamento e movimento: o rastro laranja da marca vira barra de leitura, esteira e trilho dos passos. */
 .progresso{position:fixed;top:0;left:0;right:0;height:4px;background:var(--laranja);transform:scaleX(0);transform-origin:left;z-index:6;pointer-events:none}
-.topo{transition:box-shadow .25s}
+.topo{transition:box-shadow .25s,margin-bottom .25s cubic-bezier(.2,.8,.2,1)}
 .topo.rolou{box-shadow:0 6px 24px rgba(1,36,72,.18)}
 .botao{transition:translate .18s cubic-bezier(.2,.8,.2,1),scale .18s cubic-bezier(.2,.8,.2,1),filter .18s}
 .botao:hover{translate:0 -2px}
@@ -55,9 +55,12 @@ section{padding:88px 0}
 /* Logo com presença: grande no topo da página, encolhe ao rolar para não tomar a tela. */
 .marca svg{height:96px;width:122px;transition:height .25s cubic-bezier(.2,.8,.2,1),width .25s cubic-bezier(.2,.8,.2,1)}
 .topo.rolou .marca svg{height:62px;width:79px}
+/* A margem devolve a altura que a logo perde, para a página não pular nem o cabeçalho tremer. */
+.topo.rolou{margin-bottom:34px}
+@media (max-width:720px){.topo.rolou{margin-bottom:24px}}
 @media (max-width:720px){.marca svg{height:76px;width:97px}.topo.rolou .marca svg{height:52px;width:66px}}
 footer svg{height:110px;width:140px}
-@media (prefers-reduced-motion:reduce){.marca svg{transition:none}}
+@media (prefers-reduced-motion:reduce){.marca svg,.topo{transition:none}}
 
 /* contatos diretos */
 .gente{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:8px 0 14px}

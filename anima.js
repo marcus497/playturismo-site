@@ -9,7 +9,14 @@ document.addEventListener("DOMContentLoaded", () => {
     // barra de leitura no topo e sombra do cabeçalho
     scroll(animate(".progresso", { scaleX: [0, 1] }, { ease: "linear" }));
     const topo = um(".topo");
-    scroll(p => topo.classList.toggle("rolou", p > 0.005));
+    // encolhe depois de 100px e só volta a crescer abaixo de 40px: com um limite só, o cabeçalho tremia
+    const medir = () => {
+      const y = window.scrollY;
+      if (y > 100) topo.classList.add("rolou");
+      else if (y < 40) topo.classList.remove("rolou");
+    };
+    addEventListener("scroll", medir, { passive: true });
+    medir();
 
     // título entra palavra por palavra
     const pals = [];
