@@ -1,0 +1,1 @@
+(function(){var p=decodeURIComponent(location.pathname).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");if(/^\/(roteiro|passeio|planej)/.test(p)&&p!=="/roteiro/"){location.replace("/roteiro/")}})();
